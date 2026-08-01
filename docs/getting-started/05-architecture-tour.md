@@ -92,15 +92,23 @@ The exact messages and class names depend on the object, but the separation betw
 
 ---
 
-In an Open Toontown-style repository, locate:
+Use the official [Open Toontown repository](https://github.com/open-toontown/open-toontown) for this exercise. Start at the repository root and locate each example:
 
-- The Astron YAML configuration.
-- The `.dc` files.
-- One launcher or startup script for your platform.
-- One pair of files whose names end in `.py` and `AI.py`.
-- The configuration value that tells Panda3D where resources are located.
+| What to find | Open Toontown example | Layer that owns it |
+| --- | --- | --- |
+| Astron YAML configuration | [`astron/config/astrond.yml`](https://github.com/open-toontown/open-toontown/blob/develop/astron/config/astrond.yml) | Configures Astron's Message Director, ClientAgent, State Server, database, and Event Logger roles. |
+| DC files | [`etc/otp.dc`](https://github.com/open-toontown/open-toontown/blob/develop/etc/otp.dc) and [`etc/toon.dc`](https://github.com/open-toontown/open-toontown/blob/develop/etc/toon.dc) | Declare the distributed classes and network fields shared by clients and server processes. |
+| Platform startup script | macOS: `darwin/start-game.sh`; Windows: `win32/start_game.bat`; Linux: `linux/start-game.sh` | Starts the game client. The same platform folders also contain scripts for Astron, UberDOG, and the AI server. |
+| Client and AI class pair | [`otp/distributed/DistributedDistrict.py`](https://github.com/open-toontown/open-toontown/blob/develop/otp/distributed/DistributedDistrict.py) and [`otp/distributed/DistributedDistrictAI.py`](https://github.com/open-toontown/open-toontown/blob/develop/otp/distributed/DistributedDistrictAI.py) | Splits the district's client-facing representation from its authoritative AI behavior. |
+| Panda3D resource path | [`etc/Configrc.prc`](https://github.com/open-toontown/open-toontown/blob/develop/etc/Configrc.prc#L17-L19), specifically `model-path resources` | Tells Panda3D to search the repository's `resources/` directory when loading models and related files. |
 
-Do not change anything yet. The goal is to learn which layer owns each file.
+These are **repository-relative paths**. If your cloned repository folder is named `game`, then `game/astron/config/astrond.yml` can describe the same first file when you are standing one folder above the repository. Once you are inside the repository root, its path is simply `astron/config/astrond.yml`; `game/` is your local folder name, not part of Open Toontown's internal layout.
+
+Open each file and identify what it configures or implements, but do not change anything yet. The goal is to learn which layer owns each file.
+
+**[HINT]**: If you are using VSCode, you can hit Ctrl+p or CMD+p to open a search bar where you can type in the file name + extension.
+
+*TIP*: `.dc` files are not syntax highlighted by default, in order to read these types of files better install the `DCFILE Support` by maxrdz extension on VSCODE! (make sure to cmd+shift+p and reload window)
 
 ## Chapter checklist
 

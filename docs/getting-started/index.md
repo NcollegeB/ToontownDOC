@@ -9,7 +9,6 @@ You do not need to know everything before you begin. Work through the chapters i
 FOR BEGINNERS:  
 Do not worry if you do not get it, A realistic understanding of Toontowns development takes months if not years to grasp. This guide will not only give you an understanding of how to create with Toontown but will give you understanding in almost every concept in game development.
 
-
 ## What you will learn
 
 ---
