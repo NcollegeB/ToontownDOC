@@ -1,0 +1,63 @@
+/* Keep links clearly identifiable throughout the documentation site. */
+a,
+a:visited {
+  color: #66b3ff;
+}
+
+a:hover,
+a:focus-visible {
+  color: #a8d4ff;
+}
+
+/* Keep project names visually subordinate to the major section headings. */
+.section-content h3 {
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+
+/* Project status colors use the Dracula palette for strong dark-mode contrast. */
+.project-status {
+  font-weight: 700;
+}
+
+.project-status--active {
+  color: hsl(135, 94%, 65%);
+}
+
+.project-status--development {
+  color: #f1fa8c;
+}
+
+.project-status--discontinued {
+  color: #ff5555;
+}
+
+.project-status--preservation {
+  color: #8be9fd;
+}
+
+.project-status--unclear {
+  color: #d6d6d6;
+}
+
+/* Render course checklists as clear, keyboard-accessible controls. */
+.task-list {
+  padding-left: 0;
+}
+
+.task-list-item {
+  margin: 0.4rem 0;
+  list-style-type: none;
+}
+
+.task-list-item input[type="checkbox"] {
+  margin: 0 0.55rem 0 0;
+  accent-color: #50fa7b;
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.task-list-item input[type="checkbox"]:focus-visible {
+  outline: 2px solid #8be9fd;
+  outline-offset: 2px;
+}

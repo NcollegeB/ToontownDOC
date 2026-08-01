@@ -12,7 +12,7 @@ ToontownDOC is an unofficial fan resource. It is not affiliated with Disney or a
 
 ## CHAPTERS
 
-- **Getting Started** — Learn the common terminology, tools, and skills used in Toontown development.
+- [**Getting Started**](getting-started/index.md) — Follow an eight-chapter beginner path through the tools, Python, Panda3D, architecture, a local Open Toontown tutorial, and your first contribution.
 - **Python and Panda3D** — Explore the programming language and game engine behind Toontown.
 - **Client Architecture** — Understand repositories, game states, distributed objects, resources, and the client startup process.
 - **Astron and Server Architecture** — Learn how the Message Director, State Server, database, AI, and UberDOG services work together.
