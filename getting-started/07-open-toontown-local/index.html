@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+        <title>7. Tutorial: Run Open Toontown Locally - Toontown DOCS</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        
+        
+        
+
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+            <link rel="stylesheet" href="../../assets/css/darcula-highlight.min.css">
+
+        <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="../../assets/css/dracula-ui.min.css">
+        <link rel="stylesheet" href="../../assets/css/mkdocs.min.css">
+            <link href="../../stylesheets/extra.css" rel="stylesheet">
+
+        
+            <link  rel="icon" type="image/x-icon" href="../../assets/img/favicon.ico">
+        
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+                <script>hljs.initHighlightingOnLoad();</script>
+
+</head>
+
+<body class="drac-bg-black-secondary drac-text-grey-ternary drac-text drac-scrollbar-purple">
+
+    <main class="d-flex">
+
+        <!-- block sidebar -->
+            <nav id="sidebar" class="sidebar drac-bg-black">
+    <div class="custom-menu">
+        <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Menu</span>
+        </button>
+    </div>
+
+    <div class="p-4">
+        
+
+        <div class="drac-text-center">
+            
+                <span class="drac-text drac-line-height drac-text-white">Toontown DOCS</span>
+            
+        </div>
+
+        <div class="drac-box flex-column">
+            <ul class="dot-ul">
+                <li><div class="dot-li drac-bg-cyan"></div></li>
+                <li><div class="dot-li drac-bg-green"></div></li>
+                <li><div class="dot-li drac-bg-orange"></div></li>
+                <li><div class="dot-li drac-bg-pink"></div></li>
+                <li><div class="dot-li drac-bg-purple"></div></li>
+                <li><div class="dot-li drac-bg-red"></div></li>
+                <li><div class="dot-li drac-bg-yellow"></div></li>
+            </ul>
+        </div>
+
+        <hr class="drac-divider" />
+
+        <!-- block menu -->
+        <ul class="mb-5 drac-list drac-list-none">
+            
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Home
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class=" active 
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#getting-started-collapse" aria-expanded="false">
+                    Getting Started
+                </a>
+                <div class="collapse" id="getting-started-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../01-welcome/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Welcome to Toontown Development
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../02-development-workspace/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. Build Your Development Workspace
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../03-python-basics/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Python You Need for Toontown
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../04-panda3d-basics/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Meet Panda3D
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../05-architecture-tour/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. How a Toontown Project Fits Together
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../06-distributed-objects/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            6. Distributed Objects and Game Networking
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="./"
+            class=" active 
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            7. Tutorial: Run Open Toontown Locally
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../08-first-change/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            8. Make Your First Change
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../about/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    About
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../../projects/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Projects
+                </a>
+            </li>
+        </ul>
+        <!-- endblock -->
+    </div>
+</nav>
+        <!-- endblock -->
+
+        <nav class="divider drac-bg-purple-cyan"></nav>
+
+        <div class="content">
+            <!-- block header -->
+                <header>
+    <nav class="navbar navbar-expand-xl drac-bg-purple">
+        <div class="container-fluid">
+            
+            <button class="navbar-toggler w-100 text-center" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsMenu"
+                aria-controls="navbarsMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse flex-column ml-auto" id="navbarsMenu">
+                <ul class="navbar-nav text-md-center">
+
+                    <!-- block preview -->
+                    <li class="nav-item">
+                            
+        <div class="container">
+            <div class="row row-preview">
+                <div class="col">
+                    <a href="../06-distributed-objects/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover">
+                        <i class="fa fa-arrow-left"></i> Previous
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="../08-first-change/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover" style="padding-left: 3%;">
+                        Next <i class="fa fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block search -->
+                    <li class="nav-item"><div role="search" class="search-box">
+	<form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+		<input type="text" name="q" class="drac-input drac-input-search drac-input-white drac-text-white drac-bg-black-secondary"
+		placeholder="Search docs" title="Type search term here" />
+	</form>
+</div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block source -->
+                    <li class="nav-item">
+                        
+                    </li>
+                    <!--  endblock -->
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+            <!-- endblock -->
+
+            <!-- block content -->
+                <section class="p-md-5 section-content">
+    <article>
+        <p><h1 id="chapter-7-tutorial-run-open-toontown-locally">Chapter 7: Tutorial: Run Open Toontown Locally</h1>
+<p>This chapter assembles the official <a href="https://github.com/open-toontown/open-toontown">Open Toontown</a> reference project for local development. It is a best-effort development setup, not a one-click installer.</p>
+<blockquote>
+<p><strong>Source check:</strong> The repository layout and launch scripts in this chapter were reviewed against the official <code>develop</code> branch at commit <a href="https://github.com/open-toontown/open-toontown/commit/2f1f2c487446ae8b364590c6a11795ce20c72797"><code>2f1f2c4</code></a> on July 31, 2026. Upstream dependency downloads and support can change independently.</p>
+</blockquote>
+<h2 id="what-you-will-learn">What you will learn</h2>
+<hr />
+<ul>
+<li>Which custom runtime and resources Open Toontown requires.</li>
+<li>How to place the source and resources in the expected layout.</li>
+<li>How platform support differs between Windows, Intel macOS, Apple Silicon, and Linux.</li>
+<li>How to launch Astron, UberDOG, the AI district, and the client in order.</li>
+<li>How to make and inspect one safe local presentation change.</li>
+</ul>
+<h2 id="read-the-platform-limits-first">Read the platform limits first</h2>
+<hr />
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Upstream route</th>
+<th>Important limitation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Windows x86/x86-64</strong></td>
+<td>Install the custom Panda3D 1.11 SDK linked by the upstream README.</td>
+<td>The linked installers are dated January 2023; verify them before relying on them.</td>
+</tr>
+<tr>
+<td><strong>Intel macOS</strong></td>
+<td>Use Python 3.9 and the upstream custom <code>x86_64</code> Panda3D wheel.</td>
+<td>The documented wheel is Intel-only.</td>
+</tr>
+<tr>
+<td><strong>Apple Silicon macOS</strong></td>
+<td>No official beginner installation is documented.</td>
+<td>It may require an Intel/Rosetta environment or a custom native build. Do not mix architectures inside one runtime.</td>
+</tr>
+<tr>
+<td><strong>Linux</strong></td>
+<td>Build the <a href="https://github.com/open-toontown/panda3d">Open Toontown Panda3D fork</a> and Astron.</td>
+<td>The repository does not ship a Linux <code>astrond</code> binary, making this an advanced route.</td>
+</tr>
+</tbody>
+</table>
+<p>Follow the current <a href="https://github.com/open-toontown/open-toontown#setup">upstream setup instructions</a> for dependency downloads. If those instructions or binaries no longer work on your platform, stop and check the repository's issues before substituting unrelated packages.</p>
+<h2 id="required-pieces">Required pieces</h2>
+<hr />
+<p>You need:</p>
+<ul>
+<li>Git.</li>
+<li>Python 3.9.</li>
+<li>Open Toontown's custom Panda3D build containing <code>libotp</code> and <code>libtoontown</code>.</li>
+<li>The <a href="https://github.com/open-toontown/resources">Open Toontown resources repository</a>.</li>
+<li>A compatible Astron executable.</li>
+<li>Several terminal windows or tabs.</li>
+</ul>
+<p>Stock Panda3D from <code>pip install panda3d</code> is not a replacement for the custom build. The normal package does not provide the Toontown-specific engine modules expected by this codebase.</p>
+<h2 id="keep-this-environment-local">Keep this environment local</h2>
+<hr />
+<p>The supplied configuration is intended for development. Do not port-forward its ports, expose the Astron ClientAgent to the public internet, or treat the development login token as production authentication.</p>
+<p>The resources repository states that its extracted Toontown assets remain Disney property and are provided without a license grant. Use them only as described by the source notice and do not redistribute them as though they were open-source assets.</p>
+<h2 id="clone-the-source-and-resources">Clone the source and resources</h2>
+<hr />
+<p>From a folder where you keep development projects:</p>
+<pre><code class="language-bash">git clone --branch develop https://github.com/open-toontown/open-toontown.git
+git clone https://github.com/open-toontown/resources.git open-toontown/resources
+cd open-toontown
+</code></pre>
+<p>Confirm that the nested layout exists:</p>
+<pre><code class="language-text">open-toontown/
+├── README.md
+├── requirements.txt
+├── resources/
+│   ├── models/
+│   ├── phase_3/
+│   └── ...
+├── toontown/
+└── otp/
+</code></pre>
+<p>If you have <code>open-toontown/resources/resources</code>, you cloned from the wrong directory. Move back to the project root and correct the layout before continuing.</p>
+<h2 id="prepare-the-matching-python-runtime">Prepare the matching Python runtime</h2>
+<hr />
+<p>Install the custom Panda3D build using the upstream instructions for your platform. Then use that same Python 3.9 interpreter for the small Python dependency list:</p>
+<pre><code class="language-bash">python3.9 -m pip install -r requirements.txt
+</code></pre>
+<p>On Windows, the launch scripts read the interpreter location from the repository's <code>PPYTHON_PATH</code> file. If your custom SDK is installed elsewhere, update that file to the full path of its <code>ppython.exe</code>.</p>
+<p>On macOS and Linux, the supplied shell scripts call <code>python3.9</code>. Confirm that command resolves to the interpreter where you installed the custom build.</p>
+<p>Check the required modules:</p>
+<pre><code class="language-bash">python3.9 -c &quot;import panda3d.core, panda3d.otp, panda3d.toontown; print('Open Toontown runtime ready')&quot;
+</code></pre>
+<p>Do not continue if this reports a missing <code>panda3d.otp</code> or <code>panda3d.toontown</code> module. That normally means stock Panda3D or the wrong Python interpreter is selected.</p>
+<h2 id="start-the-four-processes">Start the four processes</h2>
+<hr />
+<p>Each process keeps running, so use a separate terminal tab or window for each one. Wait for each service to finish booting before starting the next.</p>
+<p>On Windows, open <code>open-toontown\win32</code> and run in order:</p>
+<pre><code class="language-batch">start_astron_server.bat
+start_uberdog_server.bat
+start_ai_server.bat
+start_game.bat
+</code></pre>
+<p>On a supported macOS setup, open <code>open-toontown/darwin</code> and run in order:</p>
+<pre><code class="language-bash">./start-astron-server.sh
+./start-uberdog-server.sh
+./start-ai-server.sh
+./start-game.sh
+</code></pre>
+<p>Linux uses the equivalent scripts in <code>open-toontown/linux</code> only after you have built and placed a compatible <code>astron/linux/astrond</code> executable.</p>
+<p>The expected sequence is always:</p>
+<pre><code class="language-text">Astron → UberDOG → AI / district → game client
+</code></pre>
+<p>If the complete stack starts successfully, the client should connect to the local district and allow you to create a Toon.</p>
+<h2 id="make-one-safe-local-change">Make one safe local change</h2>
+<hr />
+<p>Open <code>etc/Configrc.prc</code> and find:</p>
+<pre><code class="language-text">window-title Toontown
+</code></pre>
+<p>Change only the value to:</p>
+<pre><code class="language-text">window-title My Local Toontown Test
+</code></pre>
+<p>Restart the client and confirm that the window title changed. Then inspect your edit from the repository root:</p>
+<pre><code class="language-bash">git diff -- etc/Configrc.prc
+</code></pre>
+<p>Change the title back manually and run the same <code>git diff</code> command again. It should produce no output. This completes a safe edit-test-inspect-revert cycle without changing gameplay or network compatibility.</p>
+<h2 id="common-problems">Common problems</h2>
+<hr />
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause or next check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>No module named panda3d.otp</code> or <code>panda3d.toontown</code></td>
+<td>You installed stock Panda3D or invoked a different Python interpreter.</td>
+</tr>
+<tr>
+<td><code>python3.9: command not found</code></td>
+<td>Python 3.9 is missing or is not available under the name used by the scripts.</td>
+</tr>
+<tr>
+<td>Astron executable is missing</td>
+<td>You selected an unsupported platform build or, on Linux, have not built Astron yet.</td>
+</tr>
+<tr>
+<td>A later service cannot connect</td>
+<td>An earlier service failed, is still starting, or was opened from the wrong platform directory.</td>
+</tr>
+<tr>
+<td>Models or textures cannot be found</td>
+<td>The resources repository is incomplete or is not directly at <code>open-toontown/resources</code>.</td>
+</tr>
+<tr>
+<td>The game cannot open a window</td>
+<td>Check architecture compatibility, graphics output, and the first Panda3D error; do not assume a networking problem.</td>
+</tr>
+</tbody>
+</table>
+<p>When requesting help, include your OS, CPU architecture, exact Python path, the first failing process, and its complete terminal output.</p>
+<h2 id="stop-the-environment">Stop the environment</h2>
+<hr />
+<p>Close the client, then stop the AI, UberDOG, and Astron processes with Ctrl+C. Local Astron database files and logs are stored inside the repository's <code>astron</code> directory; treat them as development data and never commit credentials or private player information.</p>
+<h2 id="chapter-checklist">Chapter checklist</h2>
+<hr />
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> I checked whether my platform has a documented upstream route.</li>
+<li class="task-list-item"><input type="checkbox"/> The source and resources repositories use the expected nested layout.</li>
+<li class="task-list-item"><input type="checkbox"/> My selected Python can import the custom Toontown engine modules.</li>
+<li class="task-list-item"><input type="checkbox"/> I started the four processes in order or recorded the first exact blocker.</li>
+<li class="task-list-item"><input type="checkbox"/> I completed and reverted the local window-title experiment.</li>
+</ul>
+<p><a href="../06-distributed-objects/">← Chapter 6</a> · <a href="../08-first-change/">Continue to Chapter 8 →</a></p></p>
+    </article>
+</section>
+            <!-- endblock -->
+
+            <!-- block footer -->
+                <footer>
+    <div class="d-flex flex-sm-row justify-content-between py-2 border-top drac-text-black drac-bg-cyan-green">
+        <a href="https://github.com/dracula/mkdocs" target="_blank" style="padding-left: 1%;"
+            class="footer-text drac-anchor drac-text-black drac-text-purple--hover">
+            Made with Dracula Theme for MkDocs
+        </a>
+    </div>
+</footer>
+            <!-- endblock -->
+        </div>
+
+    </main>
+
+        <script>var base_url = '../..';</script>
+        <script src="../../assets/js/jquery-3.3.1.slim.min.js"></script>
+        <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+        <script src="../../assets/js/mkdocs.js"></script>
+			<script src="../../javascripts/checklist-progress.js" defer></script>
+			<script src="../../search/main.js" defer></script>
+
+</body>
+
+</html>

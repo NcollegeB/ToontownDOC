@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+        <title>2. Build Your Development Workspace - Toontown DOCS</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        
+        
+        
+
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+            <link rel="stylesheet" href="../../assets/css/darcula-highlight.min.css">
+
+        <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="../../assets/css/dracula-ui.min.css">
+        <link rel="stylesheet" href="../../assets/css/mkdocs.min.css">
+            <link href="../../stylesheets/extra.css" rel="stylesheet">
+
+        
+            <link  rel="icon" type="image/x-icon" href="../../assets/img/favicon.ico">
+        
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+                <script>hljs.initHighlightingOnLoad();</script>
+
+</head>
+
+<body class="drac-bg-black-secondary drac-text-grey-ternary drac-text drac-scrollbar-purple">
+
+    <main class="d-flex">
+
+        <!-- block sidebar -->
+            <nav id="sidebar" class="sidebar drac-bg-black">
+    <div class="custom-menu">
+        <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Menu</span>
+        </button>
+    </div>
+
+    <div class="p-4">
+        
+
+        <div class="drac-text-center">
+            
+                <span class="drac-text drac-line-height drac-text-white">Toontown DOCS</span>
+            
+        </div>
+
+        <div class="drac-box flex-column">
+            <ul class="dot-ul">
+                <li><div class="dot-li drac-bg-cyan"></div></li>
+                <li><div class="dot-li drac-bg-green"></div></li>
+                <li><div class="dot-li drac-bg-orange"></div></li>
+                <li><div class="dot-li drac-bg-pink"></div></li>
+                <li><div class="dot-li drac-bg-purple"></div></li>
+                <li><div class="dot-li drac-bg-red"></div></li>
+                <li><div class="dot-li drac-bg-yellow"></div></li>
+            </ul>
+        </div>
+
+        <hr class="drac-divider" />
+
+        <!-- block menu -->
+        <ul class="mb-5 drac-list drac-list-none">
+            
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Home
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class=" active 
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#getting-started-collapse" aria-expanded="false">
+                    Getting Started
+                </a>
+                <div class="collapse" id="getting-started-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../01-welcome/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Welcome to Toontown Development
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="./"
+            class=" active 
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. Build Your Development Workspace
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../03-python-basics/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Python You Need for Toontown
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../04-panda3d-basics/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Meet Panda3D
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../05-architecture-tour/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. How a Toontown Project Fits Together
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../06-distributed-objects/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            6. Distributed Objects and Game Networking
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../07-open-toontown-local/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            7. Tutorial: Run Open Toontown Locally
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../08-first-change/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            8. Make Your First Change
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../about/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    About
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../../projects/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Projects
+                </a>
+            </li>
+        </ul>
+        <!-- endblock -->
+    </div>
+</nav>
+        <!-- endblock -->
+
+        <nav class="divider drac-bg-purple-cyan"></nav>
+
+        <div class="content">
+            <!-- block header -->
+                <header>
+    <nav class="navbar navbar-expand-xl drac-bg-purple">
+        <div class="container-fluid">
+            
+            <button class="navbar-toggler w-100 text-center" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsMenu"
+                aria-controls="navbarsMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse flex-column ml-auto" id="navbarsMenu">
+                <ul class="navbar-nav text-md-center">
+
+                    <!-- block preview -->
+                    <li class="nav-item">
+                            
+        <div class="container">
+            <div class="row row-preview">
+                <div class="col">
+                    <a href="../01-welcome/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover">
+                        <i class="fa fa-arrow-left"></i> Previous
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="../03-python-basics/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover" style="padding-left: 3%;">
+                        Next <i class="fa fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block search -->
+                    <li class="nav-item"><div role="search" class="search-box">
+	<form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+		<input type="text" name="q" class="drac-input drac-input-search drac-input-white drac-text-white drac-bg-black-secondary"
+		placeholder="Search docs" title="Type search term here" />
+	</form>
+</div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block source -->
+                    <li class="nav-item">
+                        
+                    </li>
+                    <!--  endblock -->
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+            <!-- endblock -->
+
+            <!-- block content -->
+                <section class="p-md-5 section-content">
+    <article>
+        <p><h1 id="chapter-2-build-your-development-workspace">Chapter 2: Build Your Development Workspace</h1>
+<p>A development workspace is simply a project folder plus the tools used to inspect, run, and change it. Set up the basics first so later errors are easier to identify.</p>
+<h2 id="what-you-will-learn">What you will learn</h2>
+<hr />
+<ul>
+<li>What Git, GitHub, Python, a terminal, and a code editor each do.</li>
+<li>How to verify the tools available on your computer.</li>
+<li>Why Python virtual environments are useful.</li>
+<li>How to clone and inspect a repository without changing it.</li>
+</ul>
+<h2 id="the-core-tools">The core tools</h2>
+<hr />
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Code editor</strong></td>
+<td>Opens folders, searches code, highlights syntax, and helps you navigate definitions. Visual Studio Code is common, but it is not required.</td>
+</tr>
+<tr>
+<td><strong>Terminal</strong></td>
+<td>Runs commands and shows the full output from programs and development tools.</td>
+</tr>
+<tr>
+<td><strong>Git</strong></td>
+<td>Records file changes and lets you create branches and commits locally.</td>
+</tr>
+<tr>
+<td><strong>GitHub</strong></td>
+<td>Hosts repositories and provides issues, pull requests, reviews, and releases.</td>
+</tr>
+<tr>
+<td><strong>Python</strong></td>
+<td>Runs much of the game and tool code used by traditional Toontown projects.</td>
+</tr>
+</tbody>
+</table>
+<p>Git and GitHub are related, but they are not the same thing. You can use Git locally without uploading anything to GitHub.</p>
+<h2 id="check-what-is-installed">Check what is installed</h2>
+<hr />
+<p>On macOS or Linux, open a terminal and run:</p>
+<pre><code class="language-bash">git --version
+python3 --version
+python3 -m pip --version
+</code></pre>
+<p>On Windows PowerShell, run:</p>
+<pre><code class="language-powershell">git --version
+py --version
+py -m pip --version
+</code></pre>
+<p>Each command should print a version instead of an error. A project's required Python version takes priority over the newest available version. For example, the Open Toontown tutorial in Chapter 7 uses Python 3.9 because its custom Panda3D build is tied to that version.</p>
+<h2 id="create-a-practice-environment">Create a practice environment</h2>
+<hr />
+<p>A virtual environment keeps packages for one practice project separate from other Python installations.</p>
+<p>macOS or Linux:</p>
+<pre><code class="language-bash">mkdir toontown-learning
+cd toontown-learning
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip --version
+</code></pre>
+<p>Windows PowerShell:</p>
+<pre><code class="language-powershell">mkdir toontown-learning
+cd toontown-learning
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip --version
+</code></pre>
+<p>After activation, the printed <code>pip</code> path should point inside <code>.venv</code>. Use <code>deactivate</code> when you want to leave the environment.</p>
+<p>The command <code>python -m pip</code> deliberately runs the package installer attached to the selected Python interpreter. That avoids installing a package for one Python version and accidentally running another.</p>
+<h2 id="understand-repository-actions">Understand repository actions</h2>
+<hr />
+<ul>
+<li><strong>Clone:</strong> Download a working copy of a repository and its Git history.</li>
+<li><strong>Fork:</strong> Create a GitHub-hosted copy under your own account.</li>
+<li><strong>Branch:</strong> Create an isolated line of work inside a repository.</li>
+<li><strong>Commit:</strong> Record a named snapshot of selected changes.</li>
+<li><strong>Pull request:</strong> Ask a repository to review and possibly merge your branch.</li>
+</ul>
+<p>To inspect this documentation project locally, for example:</p>
+<pre><code class="language-bash">git clone https://github.com/NcollegeB/ToontownDOC.git
+cd ToontownDOC
+git status
+</code></pre>
+<p><code>git status</code> is read-only. Directly after a clean clone, it should say that your working tree is clean.</p>
+<h2 id="practice-reading-command-output">Practice reading command output</h2>
+<hr />
+<p>When a command fails, save all of the following before asking for help:</p>
+<ul>
+<li>The exact command you ran.</li>
+<li>The first error and the final error line.</li>
+<li>Your operating system and processor architecture.</li>
+<li>The output of the relevant version command.</li>
+<li>The folder from which you ran the command.</li>
+</ul>
+<p>Avoid screenshots that cut off the command or error. Copyable text makes problems much easier to search and diagnose.</p>
+<h2 id="chapter-checklist">Chapter checklist</h2>
+<hr />
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> Git and Python print their versions in my terminal.</li>
+<li class="task-list-item"><input type="checkbox"/> I can explain what a virtual environment isolates.</li>
+<li class="task-list-item"><input type="checkbox"/> I know the difference between cloning, forking, branching, and committing.</li>
+<li class="task-list-item"><input type="checkbox"/> I can run <code>git status</code> and understand whether files have changed.</li>
+</ul>
+<p><a href="../01-welcome/">← Chapter 1</a> · <a href="../03-python-basics/">Continue to Chapter 3 →</a></p></p>
+    </article>
+</section>
+            <!-- endblock -->
+
+            <!-- block footer -->
+                <footer>
+    <div class="d-flex flex-sm-row justify-content-between py-2 border-top drac-text-black drac-bg-cyan-green">
+        <a href="https://github.com/dracula/mkdocs" target="_blank" style="padding-left: 1%;"
+            class="footer-text drac-anchor drac-text-black drac-text-purple--hover">
+            Made with Dracula Theme for MkDocs
+        </a>
+    </div>
+</footer>
+            <!-- endblock -->
+        </div>
+
+    </main>
+
+        <script>var base_url = '../..';</script>
+        <script src="../../assets/js/jquery-3.3.1.slim.min.js"></script>
+        <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+        <script src="../../assets/js/mkdocs.js"></script>
+			<script src="../../javascripts/checklist-progress.js" defer></script>
+			<script src="../../search/main.js" defer></script>
+
+</body>
+
+</html>

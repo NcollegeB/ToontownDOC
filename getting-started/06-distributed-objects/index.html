@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+        <title>6. Distributed Objects and Game Networking - Toontown DOCS</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        
+        
+        
+
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+            <link rel="stylesheet" href="../../assets/css/darcula-highlight.min.css">
+
+        <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="../../assets/css/dracula-ui.min.css">
+        <link rel="stylesheet" href="../../assets/css/mkdocs.min.css">
+            <link href="../../stylesheets/extra.css" rel="stylesheet">
+
+        
+            <link  rel="icon" type="image/x-icon" href="../../assets/img/favicon.ico">
+        
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+                <script>hljs.initHighlightingOnLoad();</script>
+
+</head>
+
+<body class="drac-bg-black-secondary drac-text-grey-ternary drac-text drac-scrollbar-purple">
+
+    <main class="d-flex">
+
+        <!-- block sidebar -->
+            <nav id="sidebar" class="sidebar drac-bg-black">
+    <div class="custom-menu">
+        <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Menu</span>
+        </button>
+    </div>
+
+    <div class="p-4">
+        
+
+        <div class="drac-text-center">
+            
+                <span class="drac-text drac-line-height drac-text-white">Toontown DOCS</span>
+            
+        </div>
+
+        <div class="drac-box flex-column">
+            <ul class="dot-ul">
+                <li><div class="dot-li drac-bg-cyan"></div></li>
+                <li><div class="dot-li drac-bg-green"></div></li>
+                <li><div class="dot-li drac-bg-orange"></div></li>
+                <li><div class="dot-li drac-bg-pink"></div></li>
+                <li><div class="dot-li drac-bg-purple"></div></li>
+                <li><div class="dot-li drac-bg-red"></div></li>
+                <li><div class="dot-li drac-bg-yellow"></div></li>
+            </ul>
+        </div>
+
+        <hr class="drac-divider" />
+
+        <!-- block menu -->
+        <ul class="mb-5 drac-list drac-list-none">
+            
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Home
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class=" active 
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#getting-started-collapse" aria-expanded="false">
+                    Getting Started
+                </a>
+                <div class="collapse" id="getting-started-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../01-welcome/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Welcome to Toontown Development
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../02-development-workspace/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. Build Your Development Workspace
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../03-python-basics/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Python You Need for Toontown
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../04-panda3d-basics/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Meet Panda3D
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../05-architecture-tour/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. How a Toontown Project Fits Together
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="./"
+            class=" active 
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            6. Distributed Objects and Game Networking
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../07-open-toontown-local/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            7. Tutorial: Run Open Toontown Locally
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../08-first-change/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            8. Make Your First Change
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../about/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    About
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../../projects/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Projects
+                </a>
+            </li>
+        </ul>
+        <!-- endblock -->
+    </div>
+</nav>
+        <!-- endblock -->
+
+        <nav class="divider drac-bg-purple-cyan"></nav>
+
+        <div class="content">
+            <!-- block header -->
+                <header>
+    <nav class="navbar navbar-expand-xl drac-bg-purple">
+        <div class="container-fluid">
+            
+            <button class="navbar-toggler w-100 text-center" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsMenu"
+                aria-controls="navbarsMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse flex-column ml-auto" id="navbarsMenu">
+                <ul class="navbar-nav text-md-center">
+
+                    <!-- block preview -->
+                    <li class="nav-item">
+                            
+        <div class="container">
+            <div class="row row-preview">
+                <div class="col">
+                    <a href="../05-architecture-tour/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover">
+                        <i class="fa fa-arrow-left"></i> Previous
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="../07-open-toontown-local/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover" style="padding-left: 3%;">
+                        Next <i class="fa fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block search -->
+                    <li class="nav-item"><div role="search" class="search-box">
+	<form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+		<input type="text" name="q" class="drac-input drac-input-search drac-input-white drac-text-white drac-bg-black-secondary"
+		placeholder="Search docs" title="Type search term here" />
+	</form>
+</div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block source -->
+                    <li class="nav-item">
+                        
+                    </li>
+                    <!--  endblock -->
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+            <!-- endblock -->
+
+            <!-- block content -->
+                <section class="p-md-5 section-content">
+    <article>
+        <p><h1 id="chapter-6-distributed-objects-and-game-networking">Chapter 6: Distributed Objects and Game Networking</h1>
+<p>A distributed object represents something whose identity or state must be known across parts of the game cluster. Toons, districts, doors, battles, managers, and many other systems use this pattern.</p>
+<h2 id="what-you-will-learn">What you will learn</h2>
+<hr />
+<ul>
+<li>What a distributed object and a DC file represent.</li>
+<li>How client, AI, and sometimes UberDOG classes divide responsibility.</li>
+<li>What object identifiers, zones, and channels mean at a beginner level.</li>
+<li>How to trace a distributed class without changing network behavior.</li>
+</ul>
+<h2 id="the-three-pieces-of-a-distributed-class">The three pieces of a distributed class</h2>
+<hr />
+<p>An Open Toontown-style distributed object often has:</p>
+<ol>
+<li>A <strong>DC declaration</strong> describing the class's network-visible fields and methods.</li>
+<li>A <strong>client class</strong>, commonly named <code>DistributedSomething.py</code>, that presents the object to a player.</li>
+<li>An <strong>AI class</strong>, commonly named <code>DistributedSomethingAI.py</code>, that owns authoritative game logic.</li>
+</ol>
+<p>Some objects also have a <code>UD.py</code> class for UberDOG behavior. Not every class needs all three forms.</p>
+<p>The DC declaration is a contract between components. A Python method having the same name is not enough by itself; the declaration also controls how the field is represented and who may send or receive it.</p>
+<h2 id="important-identifiers">Important identifiers</h2>
+<hr />
+<ul>
+<li><strong>Distributed object ID (doId):</strong> Identifies one distributed object within the running cluster.</li>
+<li><strong>Zone:</strong> Groups objects into a logical location or interest area. A playground and an interior may use different zones.</li>
+<li><strong>Channel:</strong> An Astron routing address used to deliver datagrams to objects or services.</li>
+<li><strong>Interest:</strong> Describes which locations and objects a client currently needs to hear about.</li>
+</ul>
+<p>These ideas are related but not interchangeable. A zone helps organize world visibility, while a channel is part of message routing.</p>
+<h2 id="authority-belongs-on-the-server">Authority belongs on the server</h2>
+<hr />
+<p>The client is appropriate for:</p>
+<ul>
+<li>Animation, sound, camera, interface, and other presentation.</li>
+<li>Capturing input.</li>
+<li>Requesting an action allowed by the DC contract.</li>
+</ul>
+<p>The AI is appropriate for:</p>
+<ul>
+<li>Validating whether an action is legal.</li>
+<li>Calculating outcomes that affect gameplay or other players.</li>
+<li>Updating authoritative shared state.</li>
+<li>Creating and deleting many district-owned objects.</li>
+</ul>
+<p>Never design a reward, battle result, inventory update, or permission check that trusts only a value supplied by the client.</p>
+<h2 id="try-it-trace-distributeddistrict">Try it: trace <code>DistributedDistrict</code></h2>
+<hr />
+<p>From the root of the official Open Toontown repository, run:</p>
+<pre><code class="language-bash">git grep -n &quot;dclass DistributedDistrict&quot;
+git grep -n &quot;class DistributedDistrict&quot;
+</code></pre>
+<p>The results lead you to a declaration in <code>etc/otp.dc</code> and related Python classes under <code>otp/distributed/</code>.</p>
+<p>Inspect them in this order:</p>
+<ol>
+<li>Read the DC class name and its field names.</li>
+<li>Open the client class and find methods matching those fields.</li>
+<li>Open the AI class and find where authoritative values are created or changed.</li>
+<li>If a UD class exists, identify what broader responsibility it handles.</li>
+<li>Search for one field name throughout the repository to see who calls it.</li>
+</ol>
+<p>You do not need to understand every keyword. Write down the path a single value follows.</p>
+<h2 id="a-safe-tracing-worksheet">A safe tracing worksheet</h2>
+<hr />
+<pre><code class="language-text">Distributed class:
+DC file and line:
+Client class:
+AI class:
+UD class, if any:
+Field I traced:
+Who creates the value:
+Who receives the value:
+What the player sees:
+</code></pre>
+<p>This is often more useful than reading a large class from top to bottom.</p>
+<h2 id="before-changing-a-dc-file">Before changing a DC file</h2>
+<hr />
+<p>DC changes can affect compatibility across the entire cluster. Before editing one, determine:</p>
+<ul>
+<li>Whether every client and service will use the same declaration.</li>
+<li>Whether the change alters field order or types.</li>
+<li>Whether stored database objects depend on the class.</li>
+<li>Whether the repository has a DC hash or compatibility check.</li>
+<li>Whether a normal Python-only change would solve the problem instead.</li>
+</ul>
+<p>For your first contribution, trace a DC field but avoid changing the schema unless a project maintainer has provided specific guidance.</p>
+<h2 id="chapter-checklist">Chapter checklist</h2>
+<hr />
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> I can explain what the DC declaration, client class, and AI class each do.</li>
+<li class="task-list-item"><input type="checkbox"/> I know the difference between a zone and an Astron channel.</li>
+<li class="task-list-item"><input type="checkbox"/> I traced one field from its declaration into Python code.</li>
+<li class="task-list-item"><input type="checkbox"/> I understand why a DC edit requires cluster-wide compatibility checks.</li>
+</ul>
+<p><a href="../05-architecture-tour/">← Chapter 5</a> · <a href="../07-open-toontown-local/">Continue to Chapter 7 →</a></p></p>
+    </article>
+</section>
+            <!-- endblock -->
+
+            <!-- block footer -->
+                <footer>
+    <div class="d-flex flex-sm-row justify-content-between py-2 border-top drac-text-black drac-bg-cyan-green">
+        <a href="https://github.com/dracula/mkdocs" target="_blank" style="padding-left: 1%;"
+            class="footer-text drac-anchor drac-text-black drac-text-purple--hover">
+            Made with Dracula Theme for MkDocs
+        </a>
+    </div>
+</footer>
+            <!-- endblock -->
+        </div>
+
+    </main>
+
+        <script>var base_url = '../..';</script>
+        <script src="../../assets/js/jquery-3.3.1.slim.min.js"></script>
+        <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+        <script src="../../assets/js/mkdocs.js"></script>
+			<script src="../../javascripts/checklist-progress.js" defer></script>
+			<script src="../../search/main.js" defer></script>
+
+</body>
+
+</html>

@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+        <title>8. Make Your First Change - Toontown DOCS</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        
+        
+        
+
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+            <link rel="stylesheet" href="../../assets/css/darcula-highlight.min.css">
+
+        <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="../../assets/css/dracula-ui.min.css">
+        <link rel="stylesheet" href="../../assets/css/mkdocs.min.css">
+            <link href="../../stylesheets/extra.css" rel="stylesheet">
+
+        
+            <link  rel="icon" type="image/x-icon" href="../../assets/img/favicon.ico">
+        
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+                <script>hljs.initHighlightingOnLoad();</script>
+
+</head>
+
+<body class="drac-bg-black-secondary drac-text-grey-ternary drac-text drac-scrollbar-purple">
+
+    <main class="d-flex">
+
+        <!-- block sidebar -->
+            <nav id="sidebar" class="sidebar drac-bg-black">
+    <div class="custom-menu">
+        <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Menu</span>
+        </button>
+    </div>
+
+    <div class="p-4">
+        
+
+        <div class="drac-text-center">
+            
+                <span class="drac-text drac-line-height drac-text-white">Toontown DOCS</span>
+            
+        </div>
+
+        <div class="drac-box flex-column">
+            <ul class="dot-ul">
+                <li><div class="dot-li drac-bg-cyan"></div></li>
+                <li><div class="dot-li drac-bg-green"></div></li>
+                <li><div class="dot-li drac-bg-orange"></div></li>
+                <li><div class="dot-li drac-bg-pink"></div></li>
+                <li><div class="dot-li drac-bg-purple"></div></li>
+                <li><div class="dot-li drac-bg-red"></div></li>
+                <li><div class="dot-li drac-bg-yellow"></div></li>
+            </ul>
+        </div>
+
+        <hr class="drac-divider" />
+
+        <!-- block menu -->
+        <ul class="mb-5 drac-list drac-list-none">
+            
+            <li class="drac-box">
+                <a href="../.."
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Home
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../.."
+                    class=" active 
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#getting-started-collapse" aria-expanded="false">
+                    Getting Started
+                </a>
+                <div class="collapse" id="getting-started-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../01-welcome/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Welcome to Toontown Development
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../02-development-workspace/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. Build Your Development Workspace
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../03-python-basics/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Python You Need for Toontown
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../04-panda3d-basics/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Meet Panda3D
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../05-architecture-tour/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. How a Toontown Project Fits Together
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../06-distributed-objects/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            6. Distributed Objects and Game Networking
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../07-open-toontown-local/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            7. Tutorial: Run Open Toontown Locally
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="./"
+            class=" active 
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            8. Make Your First Change
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../about/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    About
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../../projects/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Projects
+                </a>
+            </li>
+        </ul>
+        <!-- endblock -->
+    </div>
+</nav>
+        <!-- endblock -->
+
+        <nav class="divider drac-bg-purple-cyan"></nav>
+
+        <div class="content">
+            <!-- block header -->
+                <header>
+    <nav class="navbar navbar-expand-xl drac-bg-purple">
+        <div class="container-fluid">
+            
+            <button class="navbar-toggler w-100 text-center" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsMenu"
+                aria-controls="navbarsMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse flex-column ml-auto" id="navbarsMenu">
+                <ul class="navbar-nav text-md-center">
+
+                    <!-- block preview -->
+                    <li class="nav-item">
+                            
+        <div class="container">
+            <div class="row row-preview">
+                <div class="col">
+                    <a href="../07-open-toontown-local/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover">
+                        <i class="fa fa-arrow-left"></i> Previous
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="../../about/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover" style="padding-left: 3%;">
+                        Next <i class="fa fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block search -->
+                    <li class="nav-item"><div role="search" class="search-box">
+	<form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+		<input type="text" name="q" class="drac-input drac-input-search drac-input-white drac-text-white drac-bg-black-secondary"
+		placeholder="Search docs" title="Type search term here" />
+	</form>
+</div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block source -->
+                    <li class="nav-item">
+                        
+                    </li>
+                    <!--  endblock -->
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+            <!-- endblock -->
+
+            <!-- block content -->
+                <section class="p-md-5 section-content">
+    <article>
+        <p><h1 id="chapter-8-make-your-first-change">Chapter 8: Make Your First Change</h1>
+<p>A strong first contribution is focused, testable, and easy for another person to review. Documentation corrections, clearer error messages, small tests, and isolated bug fixes are often more useful than a large unfinished feature.</p>
+<h2 id="what-you-will-learn">What you will learn</h2>
+<hr />
+<ul>
+<li>How to choose a contribution that fits a project's needs.</li>
+<li>How to isolate work on a Git branch.</li>
+<li>How to inspect, test, and commit only the intended files.</li>
+<li>How to write a useful issue or pull-request description.</li>
+</ul>
+<h2 id="confirm-the-project-welcomes-the-change">Confirm the project welcomes the change</h2>
+<hr />
+<p>Before editing:</p>
+<ol>
+<li>Read the README, license, contribution guide, and code of conduct.</li>
+<li>Search open and closed issues and pull requests for the same idea.</li>
+<li>Check whether the repository is active and which branch receives changes.</li>
+<li>Ask before beginning a large feature or changing networking and stored data.</li>
+<li>Keep unlicensed assets, secrets, private logs, and generated build output out of Git.</li>
+</ol>
+<p>If a project is archived or does not accept contributions, you can still study it within the limits of its license.</p>
+<h2 id="choose-a-first-task">Choose a first task</h2>
+<hr />
+<p>Good starter tasks have a clear before-and-after result:</p>
+<ul>
+<li>Correct one inaccurate documentation step.</li>
+<li>Add one missing explanation or troubleshooting example.</li>
+<li>Reproduce a bug and add a small regression test.</li>
+<li>Fix one typo in a user-facing message.</li>
+<li>Remove one warning after confirming the intended behavior.</li>
+</ul>
+<p>Avoid mixing formatting, refactoring, new features, and dependency updates in one pull request.</p>
+<h2 id="create-a-branch">Create a branch</h2>
+<hr />
+<p>Begin from the project root with a clean or understood working tree:</p>
+<pre><code class="language-bash">git status
+git switch -c docs/clarify-local-setup
+</code></pre>
+<p>Use a short branch name that describes the result. A code fix might use <code>fix/trolley-crash</code>; an art workflow explanation might use <code>docs/model-export-notes</code>.</p>
+<h2 id="inspect-your-work-continuously">Inspect your work continuously</h2>
+<hr />
+<p>After each small edit:</p>
+<pre><code class="language-bash">git status --short
+git diff
+</code></pre>
+<p>Read the diff as though someone else wrote it. Look for debug output, unrelated reformatting, personal file paths, credentials, and generated files.</p>
+<p>Run the project's documented test or build command. For a ToontownDOC change, that includes:</p>
+<pre><code class="language-bash">mkdocs build --strict
+</code></pre>
+<p>For another repository, use its own instructions rather than assuming the same command applies.</p>
+<h2 id="commit-only-the-intended-paths">Commit only the intended paths</h2>
+<hr />
+<p>Stage explicit files:</p>
+<pre><code class="language-bash">git add docs/getting-started/07-open-toontown-local.md
+git diff --cached
+git commit -m &quot;docs: clarify Open Toontown startup order&quot;
+</code></pre>
+<p>Avoid <code>git add .</code> when your working tree contains unrelated work. <code>git diff --cached</code> is your final chance to check exactly what the commit will contain.</p>
+<p>A useful commit message describes the result, not the act of editing. Prefer <code>client: prevent duplicate dialog</code> over <code>changed files</code>.</p>
+<h2 id="write-a-reviewable-pull-request">Write a reviewable pull request</h2>
+<hr />
+<p>Use a description such as:</p>
+<pre><code class="language-text">## What changed
+- Clarified which service must start before the AI server.
+- Added the expected resources directory layout.
+
+## Why
+New contributors were reaching the client before a district was available.
+
+## How I tested it
+- Built the documentation with strict warnings enabled.
+- Followed every command from a clean folder.
+
+## Limits
+- Linux dependency builds were not tested.
+</code></pre>
+<p>Be precise about what you did <strong>not</strong> test. Maintainers can then review risk and fill the right gaps.</p>
+<h2 id="report-problems-well">Report problems well</h2>
+<hr />
+<p>If you cannot fix an issue, a careful report is still a contribution. Include:</p>
+<ul>
+<li>A short descriptive title.</li>
+<li>Exact steps that reproduce the problem.</li>
+<li>Expected and actual results.</li>
+<li>Complete error text or a focused log.</li>
+<li>Operating system, architecture, versions, and relevant hardware.</li>
+<li>The commit or release you tested.</li>
+<li>The smallest example that still fails.</li>
+</ul>
+<p>Remove account tokens, IP addresses you do not intend to publish, personal paths, and private player data before posting logs.</p>
+<h2 id="continue-learning">Continue learning</h2>
+<hr />
+<p>Use the <a href="../../projects/">Toontown Project Directory</a> to choose a maintained project or focused development tool. Then deepen the area connected to your goal:</p>
+<ul>
+<li>Python and Panda3D programming.</li>
+<li>Client interfaces, finite-state machines, and presentation.</li>
+<li>AI, UberDOG, Astron, and distributed objects.</li>
+<li>Models, textures, animation, audio, and DNA scenes.</li>
+<li>Testing, tooling, documentation, and community support.</li>
+</ul>
+<p>You can also ask development questions in the <a href="https://discord.gg/N7xmrXefwD">Toontown Dev Discord</a>. Share the exact project, version, goal, command, and error so others can help efficiently.</p>
+<h2 id="final-checklist">Final checklist</h2>
+<hr />
+<ul class="task-list">
+<li class="task-list-item"><input type="checkbox"/> I chose a focused task that the project permits.</li>
+<li class="task-list-item"><input type="checkbox"/> I isolated the work on a branch.</li>
+<li class="task-list-item"><input type="checkbox"/> I reviewed both the working diff and staged diff.</li>
+<li class="task-list-item"><input type="checkbox"/> I ran the relevant tests or documented what I could not test.</li>
+<li class="task-list-item"><input type="checkbox"/> My contribution explains what changed, why, and how it was verified.</li>
+<li class="task-list-item"><input type="checkbox"/> I know which topic I want to study next.</li>
+</ul>
+<p><a href="../07-open-toontown-local/">← Chapter 7</a> · <a href="../">Return to Getting Started</a></p></p>
+    </article>
+</section>
+            <!-- endblock -->
+
+            <!-- block footer -->
+                <footer>
+    <div class="d-flex flex-sm-row justify-content-between py-2 border-top drac-text-black drac-bg-cyan-green">
+        <a href="https://github.com/dracula/mkdocs" target="_blank" style="padding-left: 1%;"
+            class="footer-text drac-anchor drac-text-black drac-text-purple--hover">
+            Made with Dracula Theme for MkDocs
+        </a>
+    </div>
+</footer>
+            <!-- endblock -->
+        </div>
+
+    </main>
+
+        <script>var base_url = '../..';</script>
+        <script src="../../assets/js/jquery-3.3.1.slim.min.js"></script>
+        <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+        <script src="../../assets/js/mkdocs.js"></script>
+			<script src="../../javascripts/checklist-progress.js" defer></script>
+			<script src="../../search/main.js" defer></script>
+
+</body>
+
+</html>
