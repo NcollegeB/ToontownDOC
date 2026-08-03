@@ -138,6 +138,8 @@ If the complete stack starts successfully, the client should connect to the loca
 
 ---
 
+A [`.prc` file](https://docs.panda3d.org/1.11/python/programming/configuration/configuring-panda3d) is a Panda3D configuration file. It stores settings as `name value` lines that can control the game window, renderer, logging, model search paths, and other engine or project behavior. Panda3D reads these settings when an application starts, so a setting that affects an already-created window normally requires restarting that application.
+
 Open `etc/Configrc.prc` and find:
 
 ```text
@@ -150,7 +152,7 @@ Change only the value to:
 window-title My Local Toontown Test
 ```
 
-Restart the client and confirm that the window title changed. Then inspect your edit from the repository root:
+This edit changes only the game client's window title. Leave Astron, UberDOG, and the AI server running; close and restart **only the game client**, then confirm that the window title changed. Inspect your edit from the repository root:
 
 ```bash
 git diff -- etc/Configrc.prc
@@ -179,6 +181,25 @@ When requesting help, include your OS, CPU architecture, exact Python path, the 
 
 Close the client, then stop the AI, UberDOG, and Astron processes with Ctrl+C. Local Astron database files and logs are stored inside the repository's `astron` directory; treat them as development data and never commit credentials or private player information.
 
+> **Wait for Astron to shut down:** Press Ctrl+C **once**, then wait for Astron to finish and return you to the prompt. Do not press Ctrl+C repeatedly while it is shutting down. Astron treats the third interrupt as a request to exit immediately, which may result in data loss.
+
+## Optional: use one terminal on macOS or Linux
+
+---
+
+An interactive shell can run the three servers as **background jobs** while the game client remains in the foreground. From the appropriate `darwin` or `linux` platform directory, start each process in order and still wait for each server to finish booting before entering the next command:
+
+```bash
+./start-astron-server.sh &
+./start-uberdog-server.sh &
+./start-ai-server.sh &
+./start-game.sh
+```
+
+The `&` returns the prompt while that job keeps running. Use `jobs -l` to list jobs created by the current terminal. A value such as `[1]` is the shell's **job number**, referenced as `%1`; the longer number shown by `jobs -l` is its operating-system **process ID (PID)**.
+
+After closing the client, run `jobs -l`, then bring each server forward in reverse startup order with a command such as `fg %3`. Press Ctrl+C once and wait for that foreground job to finish, check `jobs -l` again, and repeat for the remaining servers using the job numbers your shell displays. Follow the Astron shutdown warning above when stopping the final job. Server output may overlap while everything shares one terminal, so separate terminal tabs are still easier when troubleshooting.
+
 ## Chapter checklist
 
 ---
@@ -188,5 +209,6 @@ Close the client, then stop the AI, UberDOG, and Astron processes with Ctrl+C. L
 - [ ] My selected Python can import the custom Toontown engine modules.
 - [ ] I started the four processes in order or recorded the first exact blocker.
 - [ ] I completed and reverted the local window-title experiment.
+- [ ] I can identify a shell job number and PID when using one terminal.
 
 [← Chapter 6](06-distributed-objects.md) · [Continue to Chapter 8 →](08-first-change.md)
