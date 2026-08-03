@@ -1,5 +1,4 @@
 Toontown Project Directory image sources
-Last reviewed: August 3, 2026
 
 These images are used as informational thumbnails. Ownership remains with each
 project or original rights holder. A repository software license does not always

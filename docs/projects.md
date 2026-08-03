@@ -1,10 +1,7 @@
 # Toontown Project Directory
 
-This page collects publicly available Toontown games, preservation efforts, open-source codebases, developer tools, libraries, and learning resources.
-
-ToontownDOC is an unofficial, noncommercial directory and is not affiliated with or endorsed by Disney or any listed project.
-
-**Last reviewed:** August 3, 2026
+This page collects publicly available Toontown games, preservation efforts,
+open-source codebases, developer tools, libraries, and learning resources.
 
 <!--
 Project-image sources and reuse notes are recorded in img/projects/SOURCES.txt.

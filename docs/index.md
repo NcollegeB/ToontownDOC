@@ -33,3 +33,5 @@ ToontownDOC is an unofficial fan resource. It is not affiliated with Disney or a
 Join [Toontown Dev](https://discord.gg/N7xmrXefwD), a project-neutral, SFW community for people interested in developing with Toontown!
 
 Toontown Dev is an unofficial fan community and is not affiliated with Disney or any individual Toontown project.
+
+**Last updated:** August 3, 2026
