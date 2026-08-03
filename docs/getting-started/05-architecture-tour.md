@@ -108,7 +108,7 @@ Open each file and identify what it configures or implements, but do not change 
 
 **[HINT]**: If you are using VSCode, you can hit Ctrl+p or CMD+p to open a search bar where you can type in the file name + extension.
 
-*TIP*: `.dc` files are not syntax highlighted by default, in order to read these types of files better install the `DCFILE Support` by maxrdz extension on VSCODE! (make sure to cmd+shift+p and reload window)
+*TIP*: `.dc` (distributed class) files are not syntax highlighted by default, in order to read these types of files better install the `DCFILE Support` by maxrdz extension on VSCODE! (make sure to cmd+shift+p and reload window)
 
 ## Chapter checklist
 

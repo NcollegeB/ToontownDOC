@@ -2,6 +2,8 @@
 
 A distributed object represents something whose identity or state must be known across parts of the game cluster. Toons, districts, doors, battles, managers, and many other systems use this pattern.
 
+> **Panda3D origin:** Distributed classes, distributed objects, and DC files are part of [Panda3D's distributed networking system](https://docs.panda3d.org/1.10/python/programming/networking/distributed/index). Open Toontown uses this Panda3D model with Astron as its server networking backend; these concepts are not unique to Open Toontown.
+
 ## What you will learn
 
 ---
