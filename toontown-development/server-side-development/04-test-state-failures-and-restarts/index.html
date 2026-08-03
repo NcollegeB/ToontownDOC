@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+        <title>4. Test State, Failures, and Restarts - Toontown DOCS</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        
+        
+        
+
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+            <link rel="stylesheet" href="../../../assets/css/darcula-highlight.min.css">
+
+        <link rel="stylesheet" href="../../../assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="../../../assets/css/dracula-ui.min.css">
+        <link rel="stylesheet" href="../../../assets/css/mkdocs.min.css">
+            <link href="../../../stylesheets/extra.css" rel="stylesheet">
+
+        
+            <link  rel="icon" type="image/x-icon" href="../../../assets/img/favicon.ico">
+        
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+                <script>hljs.initHighlightingOnLoad();</script>
+
+</head>
+
+<body class="drac-bg-black-secondary drac-text-grey-ternary drac-text drac-scrollbar-purple">
+
+    <main class="d-flex">
+
+        <!-- block sidebar -->
+            <nav id="sidebar" class="sidebar drac-bg-black">
+    <div class="custom-menu">
+        <button type="button" id="sidebarCollapse" class="btn btn-primary">
+            <i class="fa fa-bars"></i>
+            <span class="sr-only">Menu</span>
+        </button>
+    </div>
+
+    <div class="p-4">
+        
+
+        <div class="drac-text-center">
+            
+                <span class="drac-text drac-line-height drac-text-white">Toontown DOCS</span>
+            
+        </div>
+
+        <div class="drac-box flex-column">
+            <ul class="dot-ul">
+                <li><div class="dot-li drac-bg-cyan"></div></li>
+                <li><div class="dot-li drac-bg-green"></div></li>
+                <li><div class="dot-li drac-bg-orange"></div></li>
+                <li><div class="dot-li drac-bg-pink"></div></li>
+                <li><div class="dot-li drac-bg-purple"></div></li>
+                <li><div class="dot-li drac-bg-red"></div></li>
+                <li><div class="dot-li drac-bg-yellow"></div></li>
+            </ul>
+        </div>
+
+        <hr class="drac-divider" />
+
+        <!-- block menu -->
+        <ul class="mb-5 drac-list drac-list-none">
+            
+            <li class="drac-box">
+                <a href="../../.."
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Home
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#getting-started-collapse" aria-expanded="false">
+                    Getting Started
+                </a>
+                <div class="collapse" id="getting-started-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../getting-started/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../getting-started/01-welcome/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Welcome to Toontown Development
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../getting-started/02-development-workspace/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. Build Your Development Workspace
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../getting-started/03-python-basics/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Python You Need for Toontown
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../getting-started/04-panda3d-basics/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Meet Panda3D
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../getting-started/05-architecture-tour/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. How a Toontown Project Fits Together
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../getting-started/06-distributed-objects/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            6. Distributed Objects and Game Networking
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../getting-started/07-open-toontown-local/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            7. Tutorial: Run Open Toontown Locally
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../getting-started/08-first-change/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            8. Make Your First Change
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../.."
+                    class=" active 
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#toontown-development-collapse" aria-expanded="false">
+                    Toontown Development
+                </a>
+                <div class="collapse" id="toontown-development-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../common-files/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Common Files and Code Map
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="#" class="
+            drac-anchor-secondary btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+            data-bs-toggle="collapse" data-bs-target="#adding-your-first-feature-collapse" aria-expanded="false">
+            Adding Your First Feature
+        </a>
+
+        <div class="collapse" id="adding-your-first-feature-collapse">
+            <ul class="mb-5 drac-list drac-list-none">
+                    
+    <li class="drac-box-ternary">
+        <a href="../../adding-your-first-feature/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../adding-your-first-feature/01-scope-your-first-feature/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Scope Your First Feature
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../adding-your-first-feature/02-trace-before-you-edit/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. Trace Before You Edit
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../adding-your-first-feature/03-make-the-smallest-working-change/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Make the Smallest Working Change
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../adding-your-first-feature/04-verify-the-whole-lifecycle/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Verify the Whole Lifecycle
+        </a>
+    </li>
+            </ul>
+        </div>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="#" class="
+            drac-anchor-secondary btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+            data-bs-toggle="collapse" data-bs-target="#client-side-development-collapse" aria-expanded="false">
+            Client-Side Development
+        </a>
+
+        <div class="collapse" id="client-side-development-collapse">
+            <ul class="mb-5 drac-list drac-list-none">
+                    
+    <li class="drac-box-ternary">
+        <a href="../../client-side-development/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../client-side-development/01-startup-and-runtime-ownership/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Startup and Runtime Ownership
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../client-side-development/02-input-ui-and-presentation/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. Input, UI, and Presentation
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../client-side-development/03-client-distributed-object-changes/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Client Distributed-Object Changes
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../client-side-development/04-client-configuration-logs-and-restarts/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Client Configuration, Logs, and Restarts
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../client-side-development/05-project-complete-client-feature/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. Project: Complete a Client Feature
+        </a>
+    </li>
+            </ul>
+        </div>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="#" class="
+            drac-anchor-secondary btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+            data-bs-toggle="collapse" data-bs-target="#server-side-development-collapse" aria-expanded="false">
+            Server-Side Development
+        </a>
+
+        <div class="collapse" id="server-side-development-collapse">
+            <ul class="mb-5 drac-list drac-list-none">
+                    
+    <li class="drac-box-ternary">
+        <a href="../"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../01-choose-the-authoritative-owner/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Choose the Authoritative Owner
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../02-change-an-existing-ai-rule/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. Change an Existing AI Rule
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../03-server-configuration-and-validation/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Server Configuration and Validation
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="./"
+            class=" active 
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Test State, Failures, and Restarts
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../05-project-server-controlled-rule/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. Project: Build a Server-Controlled Rule
+        </a>
+    </li>
+            </ul>
+        </div>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="#" class="
+            drac-anchor-secondary btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+            data-bs-toggle="collapse" data-bs-target="#building-a-complete-networked-feature-collapse" aria-expanded="false">
+            Building a Complete Networked Feature
+        </a>
+
+        <div class="collapse" id="building-a-complete-networked-feature-collapse">
+            <ul class="mb-5 drac-list drac-list-none">
+                    
+    <li class="drac-box-ternary">
+        <a href="../../complete-networked-feature/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../complete-networked-feature/01-design-flow-and-network-contract/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Design the Flow and Network Contract
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../complete-networked-feature/02-extend-dc-and-paired-classes/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. Extend DC and Paired Classes
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../complete-networked-feature/03-implement-request-validate-broadcast/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Implement Request, Validate, Broadcast
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../complete-networked-feature/04-test-multiple-clients-and-lifecycle/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Test Multiple Clients and Lifecycle
+        </a>
+    </li>
+                    
+    <li class="drac-box-ternary">
+        <a href="../../complete-networked-feature/05-project-end-to-end-networked-feature/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. Project: Build an End-to-End Networked Feature
+        </a>
+    </li>
+            </ul>
+        </div>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#panda3d-in-practice-collapse" aria-expanded="false">
+                    Panda3D in Practice
+                </a>
+                <div class="collapse" id="panda3d-in-practice-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/01-application-lifecycle/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. The Panda3D Application Lifecycle
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/02-scene-graph/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. NodePath and the Scene Graph
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/03-transforms-and-coordinates/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Transforms and Coordinate Systems
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/04-events-and-input/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Events, Input, and Callbacks
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/05-tasks-and-time/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. Tasks, Time, and Frame-Independent Movement
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/06-directgui/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            6. Building Interfaces with DirectGUI
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/07-finite-state-machines/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            7. Finite-State Machines
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/08-assets-and-prc/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            8. Models, Audio, Search Paths, and PRC Configuration
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/09-collisions/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            9. Collisions and Interaction
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../panda3d-in-practice/10-interactive-room-project/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            10. Project: Build an Interactive Room
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#server-and-networking-collapse" aria-expanded="false">
+                    Server and Networking
+                </a>
+                <div class="collapse" id="server-and-networking-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/01-server-processes/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Server Processes and Startup Order
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/02-message-director-and-channels/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. The Message Director, Channels, and Routing
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/03-clientagent/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. ClientAgent and the Client Boundary
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/04-dc-fields-and-keywords/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. DC Fields, Keywords, and Network Contracts
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/05-zones-and-interests/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. doIds, Zones, Locations, and Interests
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/06-ai-repositories-and-objects/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            6. AI Repositories and AI Objects
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/07-uberdog-services/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            7. UberDOG Services
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/08-state-and-persistence/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            8. State Server, Persistence, and Databases
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/09-request-validation/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            9. Validate Client Requests Securely
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../server-and-networking/10-networked-feature-project/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            10. Project: Trace an Existing Networked Feature
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#art,-audio,-and-world-building-collapse" aria-expanded="false">
+                    Art, Audio, and World Building
+                </a>
+                <div class="collapse" id="art,-audio,-and-world-building-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/01-resource-pipeline/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Resource Phases and the Asset Pipeline
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/02-model-formats/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. EGG, BAM, and Other Model Formats
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/03-blender-and-export/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Blender and Export Workflows
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/04-textures-and-materials/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Textures, Materials, and Palettes
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/05-rigging-and-animation/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. Rigging and Animation
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/06-dna-and-world-building/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            6. DNA and World Building
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/07-audio/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            7. Music, Sound Effects, and Audio
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/08-organizing-assets/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            8. Organizing and Loading Assets
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/09-licensing-and-attribution/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            9. Asset Licensing and Attribution
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../art-audio-world-building/10-room-or-prop-project/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            10. Project: Build a Small Room or Prop
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#tools-and-contributions-collapse" aria-expanded="false">
+                    Tools and Contributions
+                </a>
+                <div class="collapse" id="tools-and-contributions-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/01-navigating-source/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            1. Navigate and Search a Large Codebase
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/02-logging-and-debugging/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            2. Logging and Debugging
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/03-git-workflows/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            3. Branches, Remotes, and Upstream Workflows
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/04-testing/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            4. Tests and Test Design
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/05-code-quality/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            5. Code Style and Static Analysis
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/06-profiling/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            6. Profiling and Performance
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/07-documentation/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            7. Writing and Maintaining Documentation
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/08-bug-reports/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            8. Issues and Reproducible Bug Reports
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/09-pull-requests/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            9. Pull Requests and Code Review
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../tools-and-contributions/10-ci-and-maintenance/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            10. CI and Maintainer Workflows
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../.."
+                    class="
+                    drac-anchor btn-toggle d-inline-flex align-items-center border-0 drac-text-purple--hover collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#reference-collapse" aria-expanded="false">
+                    Reference
+                </a>
+                <div class="collapse" id="reference-collapse">
+                    <ul class="mb-5 drac-list drac-list-none">
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../reference/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Overview
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../reference/architecture/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Architecture Quick Reference
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../reference/file-types/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            File Type Guide
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../reference/source-tree/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Open Toontown Source Tree Map
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../reference/distributed-object-lifecycle/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Distributed Object Lifecycle
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../reference/configuration-values/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Configuration Value Guide
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../reference/commands/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Command and Process Cheat Sheet
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../reference/glossary/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Glossary
+        </a>
+    </li>
+                            
+    <li class="drac-box-ternary">
+        <a href="../../../reference/troubleshooting/"
+            class="
+            drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+            Troubleshooting Index
+        </a>
+    </li>
+                    </ul>
+                </div>
+            </li>
+            <li class="drac-box">
+                <a href="../../../projects/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    Projects
+                </a>
+            </li>
+            <li class="drac-box">
+                <a href="../../../about/"
+                    class="
+                    drac-anchor d-inline-flex align-items-center border-0 drac-text-purple--hover">
+                    About
+                </a>
+            </li>
+        </ul>
+        <!-- endblock -->
+    </div>
+</nav>
+        <!-- endblock -->
+
+        <nav class="divider drac-bg-purple-cyan"></nav>
+
+        <div class="content">
+            <!-- block header -->
+                <header>
+    <nav class="navbar navbar-expand-xl drac-bg-purple">
+        <div class="container-fluid">
+            
+            <button class="navbar-toggler w-100 text-center" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsMenu"
+                aria-controls="navbarsMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse flex-column ml-auto" id="navbarsMenu">
+                <ul class="navbar-nav text-md-center">
+
+                    <!-- block preview -->
+                    <li class="nav-item">
+                            
+        <div class="container">
+            <div class="row row-preview">
+                <div class="col">
+                    <a href="../03-server-configuration-and-validation/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover">
+                        <i class="fa fa-arrow-left"></i> Previous
+                    </a>
+                </div>
+                <div class="col">
+                    <a href="../05-project-server-controlled-rule/"
+                        class="btn-preview drac-btn drac-btn-outline drac-text-white drac-text-cyan-green--hover" style="padding-left: 3%;">
+                        Next <i class="fa fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block search -->
+                    <li class="nav-item"><div role="search" class="search-box">
+	<form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+		<input type="text" name="q" class="drac-input drac-input-search drac-input-white drac-text-white drac-bg-black-secondary"
+		placeholder="Search docs" title="Type search term here" />
+	</form>
+</div>
+                    </li>
+                    <!--  endblock -->
+
+                    <!-- block source -->
+                    <li class="nav-item">
+                        
+                    </li>
+                    <!--  endblock -->
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+            <!-- endblock -->
+
+            <!-- block content -->
+                <section class="p-md-5 section-content">
+    <article>
+        <p><h1 id="4-test-state-failures-and-restarts">4. Test State, Failures, and Restarts</h1>
+<blockquote>
+<p><strong>Status: Planned</strong> — This placeholder reserves the chapter's scope and learning outcome. The complete explanation, examples, guided exercise, and checklist will be added later.</p>
+</blockquote>
+<p><strong>Prerequisite:</strong> Server Configuration and Validation.</p>
+<h2 id="purpose">Purpose</h2>
+<hr />
+<p>Verify authoritative behavior under normal use, invalid requests, disconnects, reconnects, and restarts while distinguishing live distributed state from persisted data.</p>
+<h2 id="planned-topics">Planned topics</h2>
+<hr />
+<ul>
+<li>Positive, boundary, invalid, and out-of-sequence requests</li>
+<li>Disconnect and reconnect effects on ownership and cleanup</li>
+<li>Live state versus database-backed state</li>
+<li>Choosing the smallest safe restart scope from the changed layer</li>
+</ul>
+<h2 id="planned-exercise">Planned exercise</h2>
+<hr />
+<p>Build a test matrix for an AI-owned rule that includes invalid input, disconnect, reconnect, and restart cases, then predict which state should survive each case.</p>
+<p><a href="../03-server-configuration-and-validation/">← Server Configuration and Validation</a> · <a href="../05-project-server-controlled-rule/">Continue to Project: Build a Server-Controlled Rule →</a></p></p>
+    </article>
+</section>
+            <!-- endblock -->
+
+            <!-- block footer -->
+                
+            <!-- endblock -->
+        </div>
+
+    </main>
+
+        <script>var base_url = '../../..';</script>
+        <script src="../../../assets/js/jquery-3.3.1.slim.min.js"></script>
+        <script src="../../../assets/js/bootstrap.bundle.min.js"></script>
+        <script src="../../../assets/js/mkdocs.js"></script>
+			<script src="../../../javascripts/color-accessibility.js" defer></script>
+			<script src="../../../javascripts/checklist-progress.js" defer></script>
+			<script src="../../../search/main.js" defer></script>
+
+</body>
+
+</html>

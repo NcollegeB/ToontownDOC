@@ -1,0 +1,132 @@
+Toontown Project Directory image sources
+Last reviewed: August 3, 2026
+
+These images are used as informational thumbnails. Ownership remains with each
+project or original rights holder. A repository software license does not always
+cover a separately hosted logo, screenshot, or avatar; review the linked terms
+before reusing an image elsewhere.
+
+astron.webp
+  Source page: https://github.com/Astron/Astron/blob/master/README.md
+  Original: https://user-images.githubusercontent.com/735098/115663653-73a11580-a306-11eb-8d74-624911f983a3.png
+  Note: Official README banner; repository is BSD-3-Clause.
+
+astronkit.webp
+  Source page: https://github.com/Toontown-Event-Horizon/AstronKit/blob/master/README.md
+  Original: https://raw.githubusercontent.com/Toontown-Event-Horizon/AstronKit/6ceba57e4843875021c81f2ab491f39a33250867/images/abc_response.png
+  Note: Stored in the MIT-licensed repository.
+
+disneys-toontown-online.webp
+  Source page: https://www.toonsoftheworld.org/
+  Original: https://www.toonsoftheworld.org/assets/rangers-e1995fee.png
+  Note: Official foundation artwork; no separate image license was located.
+
+open-level-editor.webp
+  Source page: https://github.com/OpenToontownTools/OpenLevelEditor/blob/imgui/README.md
+  Original: https://github.com/user-attachments/assets/69cd4d56-7d2c-4f9d-93d8-88d1ab0260e7
+  Note: Official README screenshot; repository is MIT, attachment license unclear.
+
+open-toontown.webp
+  Source page: https://github.com/open-toontown
+  Original: https://avatars.githubusercontent.com/u/57279108?v=4
+  Note: Official organization avatar; no separate avatar license was located.
+
+openrtm.webp
+  Source page: https://github.com/OpenToontownTools/OpenRTM/blob/python-3/README.md
+  Original: https://raw.githubusercontent.com/OpenToontownTools/web/cef98a4b98a8b5898979a082d07017a4da5562af/assets/openrtm_thumb.png
+  Note: Official README thumbnail; no explicit image license was located.
+
+panda3d.webp
+  Source page: https://discourse.panda3d.org/t/using-the-panda3d-logo/25409
+  Original: https://discourse.panda3d.org/uploads/default/original/2X/7/7e159e890a45d958f2ad11dce4e37cc2a70d288f.png
+  Note: A Panda3D maintainer explicitly permits use of assets containing the logo.
+
+public-toontown-rigs.webp
+  Source page: https://github.com/Toontown-Event-Horizon/public-toontown-rigs/blob/main/README.md
+  Original: https://github.com/user-attachments/assets/f63073bb-dafe-4353-aa6e-ad8bfa029761
+  Note: Official README screenshot; repository is Apache-2.0, attachment license unclear.
+
+tooniversal-studios.webp
+  Source page: https://tooniversal.com/
+  Original: https://tooniversal.com/static/img/logo_tooniversal.png
+  Note: Official logo; no explicit image license was located.
+
+toontown-archipelago.webp
+  Source page: https://github.com/toontown-archipelago
+  Original: https://avatars.githubusercontent.com/u/164748629?v=4
+  Note: Official organization avatar; no separate avatar license was located.
+
+toontown-archive.webp
+  Source page: https://toontownarchive.com/
+  Original: https://toontownarchive.com/images/logo.png
+  Note: Official logo; no explicit image license was located.
+
+toontown-corporate-clash.webp
+  Source page: https://corporateclash.net/
+  Original: https://sitecdn.corporateclash.net/logo1.1/logo-960w.png
+  Terms: https://corporateclash.net/help/commercial-use-guidelines
+  Note: Official logo; guidelines permit relevant noncommercial informational use
+  with attribution and a clear statement that the site is unofficial.
+
+toontown-event-horizon.webp
+  Source page: https://www.toontowneventhorizon.com/
+  Original: https://www.toontowneventhorizon.com/_astro/hero.BcafvKFp_1Dv3FF.webp
+  Note: Official homepage hero; no broad image license was located.
+
+toontown-fellowship.webp
+  Source page: https://www.portal-toontownfellowship.com/
+  Original: https://static.wixstatic.com/media/6f9a0f_c36ea1f2550a47e6a8b6cfde24261313~mv2.png/v1/fit/w_2500,h_1330,al_c/6f9a0f_c36ea1f2550a47e6a8b6cfde24261313~mv2.png
+  Note: Official Open Graph image; no explicit image license was located.
+
+toontown-infinite.webp
+  Source page: https://github.com/ToonTownInfiniteRepo/ToontownInfinite/blob/master/Resources/phase_3/maps/toontown-logo.png
+  Original: https://raw.githubusercontent.com/ToonTownInfiniteRepo/ToontownInfinite/master/Resources/phase_3/maps/toontown-logo.png
+  Note: Stored in the MIT-licensed historical repository; underlying Disney-derived
+  elements may carry separate rights.
+
+toontown-rewritten.webp
+  Source page: https://www.toontownrewritten.com/help/press
+  Original: https://cdn.toontownrewritten.com/banner/toontown_lg.jpg
+  Note: Official press/homepage artwork; no standalone image license was located.
+
+toontown-rewritten-api-docs.webp
+  Source page: https://www.toontownrewritten.com/
+  Original: https://cdn.toontownrewritten.com/banner/toontown_lg.jpg
+  Note: Official project artwork used because the API repository has no dedicated art.
+
+toontown-rewritten-release-archive.webp
+  Source page: https://github.com/ToontownRewritten/ToontownReleaseArchive/blob/main/Releases/ToontownBeta/1.0.5-install/phase_3/maps/toontown-logo.jpg
+  Original: https://raw.githubusercontent.com/ToontownRewritten/ToontownReleaseArchive/946236db4cd38db4351a84cce77e40848c19095a/Releases/ToontownBeta/1.0.5-install/phase_3/maps/toontown-logo.jpg
+  Usage notice: https://github.com/ToontownRewritten/ToontownReleaseArchive/blob/main/Releases/LICENSE.md
+  Note: Historical Disney asset; the archive's restrictions still apply.
+
+toontown-school-house.webp
+  Source page: https://github.com/Toontown-Open-Source-Initiative
+  Original: https://avatars.githubusercontent.com/u/57329474?v=4
+  Note: Official owner-organization avatar; no separate image license was located.
+
+toontown-the-grindworks.webp
+  Source page: https://itsevan.itch.io/toontown-the-grindworks
+  Original: https://img.itch.zone/aW1nLzE5OTc3OTQ1LnBuZw==/original/4mn41u.png
+  Note: Official creator-uploaded cover; no separate cover license was located.
+
+toontowns-funny-farm.webp
+  Source page: https://www.toontownsfunnyfarm.com/
+  Original: https://www.toontownsfunnyfarm.com/images/social_image.png
+  Note: Official social image; no explicit image license was located.
+
+yabee.webp
+  Source page: https://github.com/Toontown-Event-Horizon/YABEE/blob/devel/img/banner.png
+  Original: https://raw.githubusercontent.com/Toontown-Event-Horizon/YABEE/e7eee2449fd70f4b380fd4323430867fbf4c0443/img/banner.png
+  Note: Stored in the MIT-licensed repository.
+
+Cards intentionally using "(insert image here)"
+
+- Toontown: Operation Dessert Storm: an official image exists, but the project's
+  current Terms of Service prohibit reproducing project resources.
+- Toontown Sunrise: no accessible, clearly project-owned Sunrise image was found.
+- Toontown Realms and Toontown Offline: no accessible official image was found.
+- OpenToon: the repository contains no project-specific image asset.
+- Anesidora archive: no representative project-owned image was found.
+- libpandadna: no representative project artwork was found.
+- Panda Utils: no representative project artwork was found.
