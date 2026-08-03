@@ -341,15 +341,47 @@
 <p>The exact messages and class names depend on the object, but the separation between request, validation, state change, and presentation is a useful way to read networked game code.</p>
 <h2 id="try-it-source-tree-scavenger-hunt">Try it: source-tree scavenger hunt</h2>
 <hr />
-<p>In an Open Toontown-style repository, locate:</p>
-<ul>
-<li>The Astron YAML configuration.</li>
-<li>The <code>.dc</code> files.</li>
-<li>One launcher or startup script for your platform.</li>
-<li>One pair of files whose names end in <code>.py</code> and <code>AI.py</code>.</li>
-<li>The configuration value that tells Panda3D where resources are located.</li>
-</ul>
-<p>Do not change anything yet. The goal is to learn which layer owns each file.</p>
+<p>Use the official <a href="https://github.com/open-toontown/open-toontown">Open Toontown repository</a> for this exercise. Start at the repository root and locate each example:</p>
+<table>
+<thead>
+<tr>
+<th>What to find</th>
+<th>Open Toontown example</th>
+<th>Layer that owns it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Astron YAML configuration</td>
+<td><a href="https://github.com/open-toontown/open-toontown/blob/develop/astron/config/astrond.yml"><code>astron/config/astrond.yml</code></a></td>
+<td>Configures Astron's Message Director, ClientAgent, State Server, database, and Event Logger roles.</td>
+</tr>
+<tr>
+<td>DC files</td>
+<td><a href="https://github.com/open-toontown/open-toontown/blob/develop/etc/otp.dc"><code>etc/otp.dc</code></a> and <a href="https://github.com/open-toontown/open-toontown/blob/develop/etc/toon.dc"><code>etc/toon.dc</code></a></td>
+<td>Declare the distributed classes and network fields shared by clients and server processes.</td>
+</tr>
+<tr>
+<td>Platform startup script</td>
+<td>macOS: <code>darwin/start-game.sh</code>; Windows: <code>win32/start_game.bat</code>; Linux: <code>linux/start-game.sh</code></td>
+<td>Starts the game client. The same platform folders also contain scripts for Astron, UberDOG, and the AI server.</td>
+</tr>
+<tr>
+<td>Client and AI class pair</td>
+<td><a href="https://github.com/open-toontown/open-toontown/blob/develop/otp/distributed/DistributedDistrict.py"><code>otp/distributed/DistributedDistrict.py</code></a> and <a href="https://github.com/open-toontown/open-toontown/blob/develop/otp/distributed/DistributedDistrictAI.py"><code>otp/distributed/DistributedDistrictAI.py</code></a></td>
+<td>Splits the district's client-facing representation from its authoritative AI behavior.</td>
+</tr>
+<tr>
+<td>Panda3D resource path</td>
+<td><a href="https://github.com/open-toontown/open-toontown/blob/develop/etc/Configrc.prc#L17-L19"><code>etc/Configrc.prc</code></a>, specifically <code>model-path resources</code></td>
+<td>Tells Panda3D to search the repository's <code>resources/</code> directory when loading models and related files.</td>
+</tr>
+</tbody>
+</table>
+<p>These are <strong>repository-relative paths</strong>. If your cloned repository folder is named <code>game</code>, then <code>game/astron/config/astrond.yml</code> can describe the same first file when you are standing one folder above the repository. Once you are inside the repository root, its path is simply <code>astron/config/astrond.yml</code>; <code>game/</code> is your local folder name, not part of Open Toontown's internal layout.</p>
+<p>Open each file and identify what it configures or implements, but do not change anything yet. The goal is to learn which layer owns each file.</p>
+<p><strong>[HINT]</strong>: If you are using VSCode, you can hit Ctrl+p or CMD+p to open a search bar where you can type in the file name + extension.</p>
+<p><em>TIP</em>: <code>.dc</code> (distributed class) files are not syntax highlighted by default, in order to read these types of files better install the <code>DCFILE Support</code> by maxrdz extension on VSCODE! (make sure to cmd+shift+p and reload window)</p>
 <h2 id="chapter-checklist">Chapter checklist</h2>
 <hr />
 <ul class="task-list">
