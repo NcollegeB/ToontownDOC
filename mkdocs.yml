@@ -12,9 +12,99 @@ nav:
       - "6. Distributed Objects and Game Networking": getting-started/06-distributed-objects.md
       - "7. Tutorial: Run Open Toontown Locally": getting-started/07-open-toontown-local.md
       - "8. Make Your First Change": getting-started/08-first-change.md
-  - About: about.md
+  - Toontown Development:
+      - Overview: toontown-development/index.md
+      - Common Files and Code Map: toontown-development/common-files.md
+      - Adding Your First Feature:
+          - Overview: toontown-development/adding-your-first-feature/index.md
+          - "1. Scope Your First Feature": toontown-development/adding-your-first-feature/01-scope-your-first-feature.md
+          - "2. Trace Before You Edit": toontown-development/adding-your-first-feature/02-trace-before-you-edit.md
+          - "3. Make the Smallest Working Change": toontown-development/adding-your-first-feature/03-make-the-smallest-working-change.md
+          - "4. Verify the Whole Lifecycle": toontown-development/adding-your-first-feature/04-verify-the-whole-lifecycle.md
+      - Client-Side Development:
+          - Overview: toontown-development/client-side-development/index.md
+          - "1. Startup and Runtime Ownership": toontown-development/client-side-development/01-startup-and-runtime-ownership.md
+          - "2. Input, UI, and Presentation": toontown-development/client-side-development/02-input-ui-and-presentation.md
+          - "3. Client Distributed-Object Changes": toontown-development/client-side-development/03-client-distributed-object-changes.md
+          - "4. Client Configuration, Logs, and Restarts": toontown-development/client-side-development/04-client-configuration-logs-and-restarts.md
+          - "5. Project: Complete a Client Feature": toontown-development/client-side-development/05-project-complete-client-feature.md
+      - Server-Side Development:
+          - Overview: toontown-development/server-side-development/index.md
+          - "1. Choose the Authoritative Owner": toontown-development/server-side-development/01-choose-the-authoritative-owner.md
+          - "2. Change an Existing AI Rule": toontown-development/server-side-development/02-change-an-existing-ai-rule.md
+          - "3. Server Configuration and Validation": toontown-development/server-side-development/03-server-configuration-and-validation.md
+          - "4. Test State, Failures, and Restarts": toontown-development/server-side-development/04-test-state-failures-and-restarts.md
+          - "5. Project: Build a Server-Controlled Rule": toontown-development/server-side-development/05-project-server-controlled-rule.md
+      - Building a Complete Networked Feature:
+          - Overview: toontown-development/complete-networked-feature/index.md
+          - "1. Design the Flow and Network Contract": toontown-development/complete-networked-feature/01-design-flow-and-network-contract.md
+          - "2. Extend DC and Paired Classes": toontown-development/complete-networked-feature/02-extend-dc-and-paired-classes.md
+          - "3. Implement Request, Validate, Broadcast": toontown-development/complete-networked-feature/03-implement-request-validate-broadcast.md
+          - "4. Test Multiple Clients and Lifecycle": toontown-development/complete-networked-feature/04-test-multiple-clients-and-lifecycle.md
+          - "5. Project: Build an End-to-End Networked Feature": toontown-development/complete-networked-feature/05-project-end-to-end-networked-feature.md
+  - Panda3D in Practice:
+      - Overview: panda3d-in-practice/index.md
+      - "1. The Panda3D Application Lifecycle": panda3d-in-practice/01-application-lifecycle.md
+      - "2. NodePath and the Scene Graph": panda3d-in-practice/02-scene-graph.md
+      - "3. Transforms and Coordinate Systems": panda3d-in-practice/03-transforms-and-coordinates.md
+      - "4. Events, Input, and Callbacks": panda3d-in-practice/04-events-and-input.md
+      - "5. Tasks, Time, and Frame-Independent Movement": panda3d-in-practice/05-tasks-and-time.md
+      - "6. Building Interfaces with DirectGUI": panda3d-in-practice/06-directgui.md
+      - "7. Finite-State Machines": panda3d-in-practice/07-finite-state-machines.md
+      - "8. Models, Audio, Search Paths, and PRC Configuration": panda3d-in-practice/08-assets-and-prc.md
+      - "9. Collisions and Interaction": panda3d-in-practice/09-collisions.md
+      - "10. Project: Build an Interactive Room": panda3d-in-practice/10-interactive-room-project.md
+  - Server and Networking:
+      - Overview: server-and-networking/index.md
+      - "1. Server Processes and Startup Order": server-and-networking/01-server-processes.md
+      - "2. The Message Director, Channels, and Routing": server-and-networking/02-message-director-and-channels.md
+      - "3. ClientAgent and the Client Boundary": server-and-networking/03-clientagent.md
+      - "4. DC Fields, Keywords, and Network Contracts": server-and-networking/04-dc-fields-and-keywords.md
+      - "5. doIds, Zones, Locations, and Interests": server-and-networking/05-zones-and-interests.md
+      - "6. AI Repositories and AI Objects": server-and-networking/06-ai-repositories-and-objects.md
+      - "7. UberDOG Services": server-and-networking/07-uberdog-services.md
+      - "8. State Server, Persistence, and Databases": server-and-networking/08-state-and-persistence.md
+      - "9. Validate Client Requests Securely": server-and-networking/09-request-validation.md
+      - "10. Project: Trace an Existing Networked Feature": server-and-networking/10-networked-feature-project.md
+  - Art, Audio, and World Building:
+      - Overview: art-audio-world-building/index.md
+      - "1. Resource Phases and the Asset Pipeline": art-audio-world-building/01-resource-pipeline.md
+      - "2. EGG, BAM, and Other Model Formats": art-audio-world-building/02-model-formats.md
+      - "3. Blender and Export Workflows": art-audio-world-building/03-blender-and-export.md
+      - "4. Textures, Materials, and Palettes": art-audio-world-building/04-textures-and-materials.md
+      - "5. Rigging and Animation": art-audio-world-building/05-rigging-and-animation.md
+      - "6. DNA and World Building": art-audio-world-building/06-dna-and-world-building.md
+      - "7. Music, Sound Effects, and Audio": art-audio-world-building/07-audio.md
+      - "8. Organizing and Loading Assets": art-audio-world-building/08-organizing-assets.md
+      - "9. Asset Licensing and Attribution": art-audio-world-building/09-licensing-and-attribution.md
+      - "10. Project: Build a Small Room or Prop": art-audio-world-building/10-room-or-prop-project.md
+  - Tools and Contributions:
+      - Overview: tools-and-contributions/index.md
+      - "1. Navigate and Search a Large Codebase": tools-and-contributions/01-navigating-source.md
+      - "2. Logging and Debugging": tools-and-contributions/02-logging-and-debugging.md
+      - "3. Branches, Remotes, and Upstream Workflows": tools-and-contributions/03-git-workflows.md
+      - "4. Tests and Test Design": tools-and-contributions/04-testing.md
+      - "5. Code Style and Static Analysis": tools-and-contributions/05-code-quality.md
+      - "6. Profiling and Performance": tools-and-contributions/06-profiling.md
+      - "7. Writing and Maintaining Documentation": tools-and-contributions/07-documentation.md
+      - "8. Issues and Reproducible Bug Reports": tools-and-contributions/08-bug-reports.md
+      - "9. Pull Requests and Code Review": tools-and-contributions/09-pull-requests.md
+      - "10. CI and Maintainer Workflows": tools-and-contributions/10-ci-and-maintenance.md
+  - Reference:
+      - Overview: reference/index.md
+      - Architecture Quick Reference: reference/architecture.md
+      - File Type Guide: reference/file-types.md
+      - Open Toontown Source Tree Map: reference/source-tree.md
+      - Distributed Object Lifecycle: reference/distributed-object-lifecycle.md
+      - Configuration Value Guide: reference/configuration-values.md
+      - Command and Process Cheat Sheet: reference/commands.md
+      - Glossary: reference/glossary.md
+      - Troubleshooting Index: reference/troubleshooting.md
   - Projects: projects.md
-theme: dracula
+  - About: about.md
+theme:
+    name: dracula
+    custom_dir: overrides
 
 markdown_extensions:
   - pymdownx.tasklist:
@@ -24,4 +114,5 @@ extra_css:
   - stylesheets/extra.css
 
 extra_javascript:
+  - javascripts/color-accessibility.js
   - javascripts/checklist-progress.js

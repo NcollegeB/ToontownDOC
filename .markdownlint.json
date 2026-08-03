@@ -1,0 +1,16 @@
+{
+  "MD033": {
+    "allowed_elements": [
+      "a",
+      "article",
+      "div",
+      "h3",
+      "img",
+      "li",
+      "p",
+      "span",
+      "strong",
+      "ul"
+    ]
+  }
+}

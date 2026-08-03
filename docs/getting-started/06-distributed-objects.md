@@ -1,6 +1,6 @@
 # Chapter 6: Distributed Objects and Game Networking
 
-A distributed object represents something whose identity or state must be known across parts of the game cluster. Toons, districts, doors, battles, managers, and many other systems use this pattern.
+A <strong class="chapter-keyword chapter-keyword--concept">distributed object</strong> represents something whose identity or state must be known across parts of the game cluster. Toons, districts, doors, battles, managers, and many other systems use this pattern.
 
 > **Panda3D origin:** Distributed classes, distributed objects, and DC files are part of [Panda3D's distributed networking system](https://docs.panda3d.org/1.10/python/programming/networking/distributed/index). Open Toontown uses this Panda3D model with Astron as its server networking backend; these concepts are not unique to Open Toontown.
 
@@ -19,7 +19,7 @@ A distributed object represents something whose identity or state must be known 
 
 An Open Toontown-style distributed object often has:
 
-1. A **DC declaration** describing the class's network-visible fields and methods.
+1. A <strong class="chapter-keyword chapter-keyword--file">DC declaration</strong> describing the class's network-visible fields and methods.
 2. A **client class**, commonly named `DistributedSomething.py`, that presents the object to a player.
 3. An **AI class**, commonly named `DistributedSomethingAI.py`, that owns authoritative game logic.
 
@@ -31,10 +31,10 @@ The DC declaration is a contract between components. A Python method having the 
 
 ---
 
-- **Distributed object ID (doId):** Identifies one distributed object within the running cluster.
-- **Zone:** Groups objects into a logical location or interest area. A playground and an interior may use different zones.
-- **Channel:** An Astron routing address used to deliver datagrams to objects or services.
-- **Interest:** Describes which locations and objects a client currently needs to hear about.
+- <strong class="chapter-keyword chapter-keyword--concept">Distributed object ID (doId)</strong>: Identifies one distributed object within the running cluster.
+- <strong class="chapter-keyword chapter-keyword--concept">Zone</strong>: Groups objects into a logical location or interest area. A playground and an interior may use different zones.
+- <strong class="chapter-keyword chapter-keyword--concept">Channel</strong>: An Astron routing address used to deliver datagrams to objects or services.
+- <strong class="chapter-keyword chapter-keyword--concept">Interest</strong>: Describes which locations and objects a client currently needs to hear about.
 
 These ideas are related but not interchangeable. A zone helps organize world visibility, while a channel is part of message routing.
 

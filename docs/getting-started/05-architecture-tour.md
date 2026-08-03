@@ -1,6 +1,6 @@
 # Chapter 5: How a Toontown Project Fits Together
 
-A multiplayer Toontown project is a collection of cooperating programs. Separating those responsibilities lets a server host a shared world while each player runs a local client.
+A multiplayer Toontown project is a collection of <strong class="chapter-keyword chapter-keyword--concept">cooperating programs</strong>. Separating those responsibilities lets a server host a shared world while each player runs a local client.
 
 ## What you will learn
 
@@ -26,9 +26,9 @@ This is an extremely simplifed learning model, not the complete network diagram.
 | Part | Main responsibility |
 | --- | --- |
 | **Client** | Renders the world, reads input, presents interfaces, plays effects, and requests allowed actions. |
-| **ClientAgent** | Accepts a game client's connection and limits which distributed messages it may send or receive. |
-| **Message Director** | Routes datagrams between channels used by the cluster's services and objects. |
-| **State Server** | Tracks the location and shared fields of active distributed objects. |
+| <strong class="chapter-keyword chapter-keyword--technology">ClientAgent</strong> | Accepts a game client's connection and limits which distributed messages it may send or receive. |
+| <strong class="chapter-keyword chapter-keyword--technology">Message Director</strong> | Routes datagrams between channels used by the cluster's services and objects. |
+| <strong class="chapter-keyword chapter-keyword--technology">State Server</strong> | Tracks the location and shared fields of active distributed objects. |
 | **Database services** | Store persistent objects such as account or avatar data according to project configuration. |
 | **AI or district** | Runs authoritative world and gameplay logic for a district. |
 | **UberDOG** | Hosts managers that need a broader scope than one district. |
@@ -82,11 +82,11 @@ Imagine a Toon attempting to collect an object:
 1. The client detects contact and sends an allowed request.
 2. Astron routes that message to the object's server-side logic.
 3. The AI checks whether the object still exists and whether the action is valid.
-4. The AI updates authoritative state.
+4. The AI updates <strong class="chapter-keyword chapter-keyword--concept">authoritative state</strong>.
 5. Astron distributes the approved update to interested clients.
 6. Each client updates the scene and plays the appropriate presentation.
 
-The exact messages and class names depend on the object, but the separation between request, validation, state change, and presentation is a useful way to read networked game code.
+The exact messages and class names depend on the object, but the separation between <strong class="chapter-keyword chapter-keyword--process">request, validation, state change, and presentation</strong> is a useful way to read networked game code.
 
 ## Try it: source-tree scavenger hunt
 
@@ -101,6 +101,8 @@ Use the official [Open Toontown repository](https://github.com/open-toontown/ope
 | Platform startup script | macOS: `darwin/start-game.sh`; Windows: `win32/start_game.bat`; Linux: `linux/start-game.sh` | Starts the game client. The same platform folders also contain scripts for Astron, UberDOG, and the AI server. |
 | Client and AI class pair | [`otp/distributed/DistributedDistrict.py`](https://github.com/open-toontown/open-toontown/blob/develop/otp/distributed/DistributedDistrict.py) and [`otp/distributed/DistributedDistrictAI.py`](https://github.com/open-toontown/open-toontown/blob/develop/otp/distributed/DistributedDistrictAI.py) | Splits the district's client-facing representation from its authoritative AI behavior. |
 | Panda3D resource path | [`etc/Configrc.prc`](https://github.com/open-toontown/open-toontown/blob/develop/etc/Configrc.prc#L17-L19), specifically `model-path resources` | Tells Panda3D to search the repository's `resources/` directory when loading models and related files. |
+
+---
 
 These are **repository-relative paths**. If your cloned repository folder is named `game`, then `game/astron/config/astrond.yml` can describe the same first file when you are standing one folder above the repository. Once you are inside the repository root, its path is simply `astron/config/astrond.yml`; `game/` is your local folder name, not part of Open Toontown's internal layout.
 

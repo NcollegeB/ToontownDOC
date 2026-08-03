@@ -24,7 +24,7 @@ You do not need to memorize Python before reading a Toontown codebase. You do ne
 | Classes | Combine state and behavior for objects such as Toons, Cogs, interfaces, and managers. |
 | Imports | Reuse a class, function, or value defined in another module. |
 
-Indentation is part of Python's syntax. Code nested inside a function, class, loop, or condition must be consistently indented.
+<strong class="chapter-keyword chapter-keyword--concept">Indentation</strong> is part of Python's syntax. Code nested inside a function, class, loop, or condition must be consistently indented.
 
 ## Try it: model a Toon
 
@@ -62,7 +62,7 @@ Expected output:
 Tutorial Toon has 18 laff.
 ```
 
-`Toon("Tutorial Toon", 15)` creates an instance. Inside the class, `self` refers to that specific instance, so another Toon could have a different name and Laff value.
+`Toon("Tutorial Toon", 15)` creates an <strong class="chapter-keyword chapter-keyword--concept">instance</strong>. Inside the class, `self` refers to that specific instance, so another Toon could have a different name and Laff value.
 
 ## Add a condition
 
@@ -90,7 +90,7 @@ Change the starting Laff and healing amount, rerun the file, and predict which m
 
 ---
 
-Every Python file is a module. An import makes names from another module available:
+Every Python file is a <strong class="chapter-keyword chapter-keyword--concept">module</strong>. An <strong class="chapter-keyword chapter-keyword--concept">import</strong> makes names from another module available:
 
 ```python
 from toontown.toon import ToonDNA
@@ -104,7 +104,7 @@ Avoid changing import paths at random. First check which Python is running and w
 
 ---
 
-A Python traceback records the path to an error. Begin with the final line:
+A Python <strong class="chapter-keyword chapter-keyword--concept">traceback</strong> records the path to an error. Begin with the final line:
 
 ```text
 TypeError: Toon.heal() missing 1 required positional argument: 'amount'

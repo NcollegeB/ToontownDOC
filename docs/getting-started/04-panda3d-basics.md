@@ -18,10 +18,10 @@
 | Concept | Purpose |
 | --- | --- |
 | `ShowBase` | Starts the engine and creates common objects such as the window, camera, loader, and task manager. |
-| Scene graph | A hierarchy of `NodePath` objects. A child's transform is relative to its parent. |
-| Loader | Loads models, textures, sounds, and other resources. |
-| Task manager | Runs repeating or delayed work over time. |
-| Events and DirectGUI | Connect keyboard, mouse, and game events to code and provide interface elements. |
+| <strong class="chapter-keyword chapter-keyword--concept">Scene graph</strong> | A hierarchy of `NodePath` objects. A child's transform is relative to its parent. |
+| <strong class="chapter-keyword chapter-keyword--concept">Loader</strong> | Loads models, textures, sounds, and other resources. |
+| <strong class="chapter-keyword chapter-keyword--concept">Task manager</strong> | Runs repeating or delayed work over time. |
+| <strong class="chapter-keyword chapter-keyword--technology">Events and DirectGUI</strong> | Connect keyboard, mouse, and game events to code and provide interface elements. |
 
 The official [Panda3D manual](https://docs.panda3d.org/) is the reference to keep open when you encounter an unfamiliar engine class.
 
@@ -35,7 +35,7 @@ Activate the practice virtual environment from Chapter 2, then run:
 python -m pip install panda3d
 ```
 
-This installs stock Panda3D for a standalone exercise. It is **not** the custom build required by Open Toontown. Keep the practice environment separate from the Open Toontown runtime you will prepare in Chapter 7.
+This installs stock Panda3D for a standalone exercise. It is **not** the <strong class="chapter-keyword chapter-keyword--technology">custom Panda3D build</strong> required by Open Toontown. Keep the practice environment separate from the Open Toontown runtime you will prepare in Chapter 7.
 
 ## Try it: make a small Panda3D scene
 
@@ -97,7 +97,7 @@ A Panda3D window should appear with a slowly rotating sample environment. Press 
 3. `reparentTo(self.render)` places that model in the visible scene graph.
 4. `accept` connects event names to Python methods.
 5. The task manager calls `spin_scene` repeatedly until it stops returning `Task.cont`.
-6. `run()` starts Panda3D's main loop.
+6. `run()` starts Panda3D's <strong class="chapter-keyword chapter-keyword--concept">main loop</strong>.
 
 When reading Toontown code, these same ideas may be spread across many classes instead of one file.
 

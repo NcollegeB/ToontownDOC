@@ -1,6 +1,6 @@
 # Chapter 2: Build Your Development Workspace
 
-A development workspace is simply a project folder plus the tools used to inspect, run, and change it. Set up the basics first so later errors are easier to identify.
+A <strong class="chapter-keyword chapter-keyword--concept">development workspace</strong> is simply a project folder plus the tools used to inspect, run, and change it. Set up the basics first so later errors are easier to identify.
 
 ## What you will learn
 
@@ -17,10 +17,10 @@ A development workspace is simply a project folder plus the tools used to inspec
 
 | Tool | Purpose |
 | --- | --- |
-| **Code editor** | Opens folders, searches code, highlights syntax, and helps you navigate definitions. Visual Studio Code is common, but it is not required. |
-| **Terminal** | Runs commands and shows the full output from programs and development tools. |
-| **Git** | Records file changes and lets you create branches and commits locally. |
-| **GitHub** | Hosts repositories and provides issues, pull requests, reviews, and releases. |
+| <strong class="chapter-keyword chapter-keyword--technology">Code editor</strong> | Opens folders, searches code, highlights syntax, and helps you navigate definitions. Visual Studio Code is common, but it is not required. |
+| <strong class="chapter-keyword chapter-keyword--technology">Terminal</strong> | Runs commands and shows the full output from programs and development tools. |
+| <strong class="chapter-keyword chapter-keyword--technology">Git</strong> | Records file changes and lets you create branches and commits locally. |
+| <strong class="chapter-keyword chapter-keyword--technology">GitHub</strong> | Hosts repositories and provides issues, pull requests, reviews, and releases. |
 | **Python** | Runs much of the game and tool code used by traditional Toontown projects. |
 
 Git and GitHub are related, but they are not the same thing. You can use Git locally without uploading anything to GitHub.
@@ -51,7 +51,7 @@ Each command should print a version instead of an error. A project's required Py
 
 ---
 
-A virtual environment keeps packages for one practice project separate from other Python installations.
+A <strong class="chapter-keyword chapter-keyword--concept">virtual environment</strong> keeps packages for one practice project separate from other Python installations.
 
 macOS or Linux:
 

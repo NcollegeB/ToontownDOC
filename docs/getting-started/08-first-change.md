@@ -1,6 +1,6 @@
 # Chapter 8: Make Your First Change
 
-A strong first contribution is focused, testable, and easy for another person to review. Documentation corrections, clearer error messages, small tests, and isolated bug fixes are often more useful than a large unfinished feature.
+A strong <strong class="chapter-keyword chapter-keyword--concept">first contribution</strong> is focused, testable, and easy for another person to review. Documentation corrections, clearer error messages, small tests, and isolated bug fixes are often more useful than a large unfinished feature.
 
 ## What you will learn
 
@@ -33,17 +33,17 @@ Good starter tasks have a clear before-and-after result:
 
 - Correct one inaccurate documentation step.
 - Add one missing explanation or troubleshooting example.
-- Reproduce a bug and add a small regression test.
+- Reproduce a bug and add a small <strong class="chapter-keyword chapter-keyword--concept">regression test</strong>.
 - Fix one typo in a user-facing message.
 - Remove one warning after confirming the intended behavior.
 
-Avoid mixing formatting, refactoring, new features, and dependency updates in one pull request.
+Avoid mixing formatting, refactoring, new features, and dependency updates in one <strong class="chapter-keyword chapter-keyword--process">pull request</strong>.
 
 ## Create a branch
 
 ---
 
-Begin from the project root with a clean or understood working tree:
+Begin from the project root with a clean or understood <strong class="chapter-keyword chapter-keyword--concept">working tree</strong>:
 
 ```bash
 git status
@@ -63,7 +63,7 @@ git status --short
 git diff
 ```
 
-Read the diff as though someone else wrote it. Look for debug output, unrelated reformatting, personal file paths, credentials, and generated files.
+Read the <strong class="chapter-keyword chapter-keyword--concept">diff</strong> as though someone else wrote it. Look for debug output, unrelated reformatting, personal file paths, credentials, and generated files.
 
 Run the project's documented test or build command. For a ToontownDOC change, that includes:
 
@@ -87,7 +87,7 @@ git commit -m "docs: clarify Open Toontown startup order"
 
 Avoid `git add .` when your working tree contains unrelated work. `git diff --cached` is your final chance to check exactly what the commit will contain.
 
-A useful commit message describes the result, not the act of editing. Prefer `client: prevent duplicate dialog` over `changed files`.
+A useful <strong class="chapter-keyword chapter-keyword--concept">commit message</strong> describes the result, not the act of editing. Prefer `client: prevent duplicate dialog` over `changed files`.
 
 ## Write a reviewable pull request
 
@@ -135,11 +135,12 @@ Remove account tokens, IP addresses you do not intend to publish, personal paths
 
 Use the [Toontown Project Directory](../projects.md) to choose a maintained project or focused development tool. Then deepen the area connected to your goal:
 
-- Python and Panda3D programming.
-- Client interfaces, finite-state machines, and presentation.
-- AI, UberDOG, Astron, and distributed objects.
-- Models, textures, animation, audio, and DNA scenes.
-- Testing, tooling, documentation, and community support.
+- [Panda3D in Practice](../panda3d-in-practice/index.md) for scenes, events, tasks, interfaces, finite-state machines, resources, and collisions.
+- [Toontown Development](../toontown-development/index.md) for a knowledge-first path from a small client feature to authoritative server changes and complete networked features.
+- [Server and Networking](../server-and-networking/index.md) for Astron, AI, UberDOG, distributed objects, persistence, and validation.
+- [Art, Audio, and World Building](../art-audio-world-building/index.md) for models, textures, animation, audio, DNA scenes, and responsible asset workflows.
+- [Tools and Contributions](../tools-and-contributions/index.md) for debugging, testing, Git collaboration, documentation, code review, and maintenance.
+- [Reference](../reference/index.md) for quick architecture, file-type, configuration, command, glossary, and troubleshooting lookups.
 
 You can also ask development questions in the [Toontown Dev Discord](https://discord.gg/N7xmrXefwD). Share the exact project, version, goal, command, and error so others can help efficiently.
 

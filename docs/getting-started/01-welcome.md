@@ -17,12 +17,12 @@ Toontown development is broader than editing one Python file. A playable project
 
 | Term | What it means in this guide |
 | --- | --- |
-| **Project** | A game, tool, library, documentation site, or other organized body of work. |
-| **Panda3D** | The engine and Python framework responsible for rendering, input, audio, tasks, scene management, and more. |
-| **Client** | The program running on a player's computer. It draws the world and sends permitted actions to the server. |
-| **AI or district server** | The authoritative game service that runs world logic such as battles, NPC behavior, and many gameplay decisions. It does not mean generative AI. |
-| **UberDOG (UD)** | A server process for services shared across districts, such as friend, account, login, or code-redemption managers. Unlike the AI server, it does not run one district's game world. |
-| **Astron** | The networking backbone connecting clients and server processes. It routes messages and manages shared distributed objects, but it does not decide gameplay outcomes itself. |
+| <strong class="chapter-keyword chapter-keyword--concept">Project</strong> | A game, tool, library, documentation site, or other organized body of work. |
+| <strong class="chapter-keyword chapter-keyword--technology">Panda3D</strong> | The engine and Python framework responsible for rendering, input, audio, tasks, scene management, and more. |
+| <strong class="chapter-keyword chapter-keyword--concept">Client</strong> | The program running on a player's computer. It draws the world and sends permitted actions to the server. |
+| <strong class="chapter-keyword chapter-keyword--concept">AI or district server</strong> | The authoritative game service that runs world logic such as battles, NPC behavior, and many gameplay decisions. It does not mean generative AI. |
+| <strong class="chapter-keyword chapter-keyword--technology">UberDOG (UD)</strong> | A server process for services shared across districts, such as friend, account, login, or code-redemption managers. Unlike the AI server, it does not run one district's game world. |
+| <strong class="chapter-keyword chapter-keyword--technology">Astron</strong> | The networking backbone connecting clients and server processes. It routes messages and manages shared distributed objects, but it does not decide gameplay outcomes itself. |
 | **Resources** | Models, textures, animations, audio, fonts, DNA scene data, and other content loaded by the game. |
 
 Different codebases organize these pieces differently. The names above describe the common Open Toontown-style architecture used as the main example in this course.

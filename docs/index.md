@@ -13,24 +13,12 @@ ToontownDOC is an unofficial fan resource. It is not affiliated with Disney or a
 ## CHAPTERS
 
 - [**Getting Started**](getting-started/index.md) — Follow an eight-chapter beginner path through the tools, Python, Panda3D, architecture, a local Open Toontown tutorial, and your first contribution.
-- **Python and Panda3D** — Explore the programming language and game engine behind Toontown.
-- **Client Architecture** — Understand repositories, game states, distributed objects, resources, and the client startup process.
-- **Astron and Server Architecture** — Learn how the Message Director, State Server, database, AI, and UberDOG services work together.
-- **Local Server Setup** — Prepare a development environment and run a project locally for testing.
-- **Art and Content** — Work with models, textures, animations, audio, DNA files, and other game assets.
-- **Development Tools** — Discover editors, utilities, debugging tools, and workflows used by the community.
-- **Troubleshooting** — Find explanations for common setup, build, networking, and runtime problems.
-- **Contributing** — Learn how to improve this documentation and contribute responsibly to open-source projects.
-
-## PROJECTS
-
-- [Open Toontown](https://github.com/open-toontown/open-toontown) — An open-source Toontown Online codebase based on Disney's final public game version.
-- [Toontown School House](https://github.com/OSToontown/School-House-Py3) — A Python 3 learning project and course for understanding Toontown development.
-- [Open Level Editor](https://github.com/OpenToontownTools/OpenLevelEditor) — A modernized open-source version of Disney's Toontown level editor for working with DNA files.
-- [Astron](https://github.com/Astron/Astron) — The open-source distributed networking framework used by many Toontown projects.
-- [Panda3D](https://github.com/panda3d/panda3d) — The open-source game engine that powers Toontown.
-
-Join the discord, if you have any other projects you'd like me to add, send me a message!
+- [**Toontown Development**](toontown-development/index.md) — Apply the foundations through four guided tracks: a first feature, client-side work, server-side work, and a complete networked feature.
+- [**Panda3D in Practice**](panda3d-in-practice/index.md) — Deepen your engine knowledge through scenes, events, tasks, interfaces, finite-state machines, resources, and collisions.
+- [**Server and Networking**](server-and-networking/index.md) — Study Astron routing, ClientAgent, DC fields, AI, UberDOG, persistence, and secure request validation.
+- [**Art, Audio, and World Building**](art-audio-world-building/index.md) — Follow original or properly licensed models, textures, animation, audio, and DNA content through the asset pipeline.
+- [**Tools and Contributions**](tools-and-contributions/index.md) — Practice source navigation, debugging, Git collaboration, testing, profiling, documentation, and code review.
+- [**Reference**](reference/index.md) — Quickly look up architecture, file types, configuration, commands, terminology, and troubleshooting routes.
 
 ## USEFUL LINKS
 

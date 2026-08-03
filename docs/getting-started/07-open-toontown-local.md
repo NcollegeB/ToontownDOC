@@ -35,7 +35,7 @@ You need:
 
 - Git.
 - Python 3.9.
-- Open Toontown's custom Panda3D build containing `libotp` and `libtoontown`.
+- Open Toontown's <strong class="chapter-keyword chapter-keyword--technology">custom Panda3D build</strong> containing `libotp` and `libtoontown`.
 - The [Open Toontown resources repository](https://github.com/open-toontown/resources).
 - A compatible Astron executable.
 - Several terminal windows or tabs.
@@ -62,7 +62,7 @@ git clone https://github.com/open-toontown/resources.git open-toontown/resources
 cd open-toontown
 ```
 
-Confirm that the nested layout exists:
+Confirm that the <strong class="chapter-keyword chapter-keyword--file">nested layout</strong> exists:
 
 ```text
 open-toontown/
@@ -82,7 +82,7 @@ If you have `open-toontown/resources/resources`, you cloned from the wrong direc
 
 ---
 
-Install the custom Panda3D build using the upstream instructions for your platform. Then use that same Python 3.9 interpreter for the small Python dependency list:
+Install the custom Panda3D build using the upstream instructions for your platform. Then use that same <strong class="chapter-keyword chapter-keyword--technology">Python 3.9 interpreter</strong> for the small Python dependency list:
 
 ```bash
 python3.9 -m pip install -r requirements.txt
@@ -138,7 +138,7 @@ If the complete stack starts successfully, the client should connect to the loca
 
 ---
 
-A [`.prc` file](https://docs.panda3d.org/1.11/python/programming/configuration/configuring-panda3d) is a Panda3D configuration file. It stores settings as `name value` lines that can control the game window, renderer, logging, model search paths, and other engine or project behavior. Panda3D reads these settings when an application starts, so a setting that affects an already-created window normally requires restarting that application.
+A [`.prc` file](https://docs.panda3d.org/1.11/python/programming/configuration/configuring-panda3d) is a <strong class="chapter-keyword chapter-keyword--file">Panda3D configuration file</strong>. It stores settings as `name value` lines that can control the game window, renderer, logging, model search paths, and other engine or project behavior. Panda3D reads these settings when an application starts, so a setting that affects an already-created window normally requires restarting that application.
 
 Open `etc/Configrc.prc` and find:
 
@@ -187,7 +187,7 @@ Close the client, then stop the AI, UberDOG, and Astron processes with Ctrl+C. L
 
 ---
 
-An interactive shell can run the three servers as **background jobs** while the game client remains in the foreground. From the appropriate `darwin` or `linux` platform directory, start each process in order and still wait for each server to finish booting before entering the next command:
+An interactive shell can run the three servers as <strong class="chapter-keyword chapter-keyword--process">background jobs</strong> while the game client remains in the foreground. From the appropriate `darwin` or `linux` platform directory, start each process in order and still wait for each server to finish booting before entering the next command:
 
 ```bash
 ./start-astron-server.sh &
@@ -196,7 +196,7 @@ An interactive shell can run the three servers as **background jobs** while the 
 ./start-game.sh
 ```
 
-The `&` returns the prompt while that job keeps running. Use `jobs -l` to list jobs created by the current terminal. A value such as `[1]` is the shell's **job number**, referenced as `%1`; the longer number shown by `jobs -l` is its operating-system **process ID (PID)**.
+The `&` returns the prompt while that job keeps running. Use `jobs -l` to list jobs created by the current terminal. A value such as `[1]` is the shell's **job number**, referenced as `%1`; the longer number shown by `jobs -l` is its operating-system <strong class="chapter-keyword chapter-keyword--concept">process ID (PID)</strong>.
 
 After closing the client, run `jobs -l`, then bring each server forward in reverse startup order with a command such as `fg %3`. Press Ctrl+C once and wait for that foreground job to finish, check `jobs -l` again, and repeat for the remaining servers using the job numbers your shell displays. Follow the Astron shutdown warning above when stopping the final job. Server output may overlap while everything shares one terminal, so separate terminal tabs are still easier when troubleshooting.
 
